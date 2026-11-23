@@ -289,6 +289,8 @@ export const privacyStatement = {
     "Ethras does not store RPC request bodies, wallet addresses or signed transactions in application request logs. Client IPs are used temporarily for rate limiting. https://ethras.org/privacy",
   classix:
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
+  tsx:
+    "The TSX public RPC endpoints keep no request logs: the proxy in front of the nodes writes no access log, and the nodes do not record callers' IP addresses or request contents. There is no per-user rate limiting, no analytics and no third-party service in the path. Transactions sent with eth_sendRawTransaction are broadcast to the network unchanged. https://tsx.network",
 };
 
 export const extraRpcs = {
@@ -14984,6 +14986,33 @@ export const extraRpcs = {
   },
   52402: {
     rpcs: ["https://rpc1.quinvium.com"],
+  },
+  455: {
+    rpcs: [
+      {
+        url: "https://horizon.tsx.network/rpc",
+        tracking: "none",
+        trackingDetails: privacyStatement.tsx,
+      },
+    ],
+  },
+  454: {
+    rpcs: [
+      {
+        url: "https://bastion.tsx.network/rpc",
+        tracking: "none",
+        trackingDetails: privacyStatement.tsx,
+      },
+    ],
+  },
+  445: {
+    rpcs: [
+      {
+        url: "https://testnet.tsx.network/rpc",
+        tracking: "none",
+        trackingDetails: privacyStatement.tsx,
+      },
+    ],
   },
 };
 
