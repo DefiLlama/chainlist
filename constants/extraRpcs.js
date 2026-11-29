@@ -6221,7 +6221,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodeflare,
       },
       "https://mainnet.base.org",
-      "https://developer-access-mainnet.base.org",
       "https://li-fi-base.intustechno.workers.dev/rpc",
       {
         url: "https://base.public.blockpi.network/v1/rpc/public",
