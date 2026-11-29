@@ -21,7 +21,7 @@ export const data = {
   "explorers": [
     {
       "name": "LinkLooot BlockScan",
-      "url": "https://explorer.linklooot.com",
+      "url": "https://scan.linklooot.com",
       "standard": "EIP3091"
     }
   ]
