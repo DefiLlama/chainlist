@@ -17,6 +17,7 @@
   "shortName": "daimox",
   "chainId": 10002,
   "networkId": 10002,
+  "icon": "daimox",
   "explorers": [
     {
       "name": "DaimoX Explorer",
