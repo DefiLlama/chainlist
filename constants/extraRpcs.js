@@ -1992,6 +1992,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://arbitrum.daybreak-rpc.network",
+        tracking: "limited",
+        trackingDetails: privacyStatement.daybreak,
+      },
     ],
   },
   421613: {
