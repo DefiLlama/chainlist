@@ -1,4 +1,4 @@
-{
+export const data = {
   "name": "DaimoX One",
   "chain": "DMX",
   "rpc": [
