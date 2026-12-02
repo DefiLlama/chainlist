@@ -287,6 +287,8 @@ export const privacyStatement = {
     "Thyme Gate's public RPC is served by Thyme Labs' own nodes through our gateway; only Polygon historical state can fall back to public archive endpoints. The client IP address is used only in memory, for per-IP rate limiting over a one-second window: it is not written to logs and is not passed to the nodes or any third party. We keep aggregate counts per chain, method and response status. Error logs can contain the parameters of a failed request, never an IP. No account, no cookies, nothing sold or shared. https://thymelabs.io/privacy",
   ethras:
     "Ethras does not store RPC request bodies, wallet addresses or signed transactions in application request logs. Client IPs are used temporarily for rate limiting. https://ethras.org/privacy",
+  classix:
+    "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
 };
 
 export const extraRpcs = {
@@ -4320,6 +4322,11 @@ export const extraRpcs = {
         url: "https://rpc.swiftnodes.io/rpc/etc",
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
+      },
+      {
+        url: "https://rpc.classix.dev",
+        tracking: "yes",
+        trackingDetails: privacyStatement.classix,
       },
     ],
   },
