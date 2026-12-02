@@ -1,6 +1,6 @@
 export const data = {
   "name": "KuSpin Testnet",
-  "chain": "KSP",
+  "chain": "KUSP",
   "rpc": [
     "https://testnet-rpc.kuspin.app",
     "wss://testnet-rpc.kuspin.app/ws"
@@ -8,14 +8,13 @@ export const data = {
   "faucets": [],
   "nativeCurrency": {
     "name": "Test KuSpin",
-    "symbol": "tKSP",
+    "symbol": "tKUSP",
     "decimals": 18
   },
   "features": [
     { "name": "EIP155" },
     { "name": "EIP1559" }
   ],
-  "icon": "kuspin",
   "infoURL": "https://kuspin.app",
   "shortName": "tksp",
   "chainId": 88889,

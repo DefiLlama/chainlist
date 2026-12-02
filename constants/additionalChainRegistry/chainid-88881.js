@@ -1,6 +1,6 @@
 export const data = {
   "name": "KuSpin Chain",
-  "chain": "KSP",
+  "chain": "KUSP",
   "rpc": [
     "https://rpc.kuspin.app",
     "wss://rpc.kuspin.app/ws"
@@ -8,14 +8,13 @@ export const data = {
   "faucets": [],
   "nativeCurrency": {
     "name": "KuSpin",
-    "symbol": "KSP",
+    "symbol": "KUSP",
     "decimals": 18
   },
   "features": [
     { "name": "EIP155" },
     { "name": "EIP1559" }
   ],
-  "icon": "kuspin",
   "infoURL": "https://kuspin.app",
   "shortName": "ksp",
   "chainId": 88881,
