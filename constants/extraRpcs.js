@@ -1582,11 +1582,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.swiftnodes,
       },
       {
-        url: "https://rpc.private.mev-x.com/polygon",
-        tracking: "limited",
-        trackingDetails: privacyStatement.mevx,
-      },
-      {
         url: "https://matic.rpc.sentio.xyz",
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
