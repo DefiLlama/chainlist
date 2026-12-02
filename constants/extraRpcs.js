@@ -4740,6 +4740,12 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.pulsonic,
       },
+      {
+        url: "https://rpc.yeponpulse.com",
+        tracking: "limited",
+        trackingDetails:
+          "Yep on Pulse RPC sets no cookies and runs no analytics. Request bodies (wallet addresses, transactions) are not logged. Standard web server logs (IP address, time, user agent) are kept for 14 days for rate limiting and abuse protection, then deleted. Requests are relayed via Cloudflare to public PulseChain RPC providers. https://rpc.yeponpulse.com/privacy",
+      },
     ],
   },
   385: {
