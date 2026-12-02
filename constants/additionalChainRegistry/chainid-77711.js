@@ -15,8 +15,8 @@ module.exports = {
   ],
   "infoURL": "https://shimonay.xyz",
   "shortName": "shimo",
-  "chainId": 77711,
-  "networkId": 77711,
+  "chainId": 77771,
+  "networkId": 77771,
   "icon": "shimonay",
   "explorers": [
     {
