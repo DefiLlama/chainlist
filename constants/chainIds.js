@@ -234,6 +234,7 @@ export default {
   "17777": "eos evm",
   "18686": "moonchain",
   "18888": "titan",
+  "19890": "bav",
   "20402": "muuchain",
   "22776": "map protocol",
   "23294": "sapphire",
