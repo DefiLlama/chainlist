@@ -1,5 +1,5 @@
 export const data = {
-  name: "Zero Beacon",
+  name: "Zero [Beacon Chain]",
   chain: "ZERO",
   rpc: [],
   faucets: [],
