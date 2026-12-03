@@ -1,22 +1,27 @@
 export const data = {
   "name": "Zebvix Mainnet",
-  "chain": "ZBX",
-  "rpc": ["https://rpc.zebvixchain.com/"],
+  "chain": "ZXV",
+  "rpc": [
+    "https://rpc.zebvixchain.com/"
+  ],
   "faucets": [],
   "nativeCurrency": {
     "name": "Zebvix",
-    "symbol": "ZBX",
+    "symbol": "ZXV",
     "decimals": 18
   },
   "infoURL": "https://zebvixchain.com/",
-  "shortName": "zbx",
-  "chainId": 728990,
-  "networkId": 728990,
+  "shortName": "zxv",
+  "chainId": 1502,
+  "networkId": 1502,
+  "redFlags": [
+    "reusedChainId"
+  ],
   "explorers": [
     {
       "name": "Zebvix Scan",
       "url": "https://scan.zebvixchain.com",
-      "standard": "EIP3091"
+      "standard": "none"
     }
   ]
 }
