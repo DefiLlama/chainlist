@@ -287,6 +287,8 @@ export const privacyStatement = {
     "Thyme Gate's public RPC is served by Thyme Labs' own nodes through our gateway; only Polygon historical state can fall back to public archive endpoints. The client IP address is used only in memory, for per-IP rate limiting over a one-second window: it is not written to logs and is not passed to the nodes or any third party. We keep aggregate counts per chain, method and response status. Error logs can contain the parameters of a failed request, never an IP. No account, no cookies, nothing sold or shared. https://thymelabs.io/privacy",
   ethras:
     "Ethras does not store RPC request bodies, wallet addresses or signed transactions in application request logs. Client IPs are used temporarily for rate limiting. https://ethras.org/privacy",
+  iteradian:
+    "Iteradian's free public RPC endpoint does not log requests. We do not record request bodies, call parameters, wallet addresses or transaction data, and we never store IP addresses. For per-IP rate limiting we keep a one-way hash of each IP address, keyed with a random secret that changes every day; these hashes expire within 24 hours and cannot be linked back to an address once the day's secret expires. We keep only aggregate counts by method and status. Traffic passes through Cloudflare. No accounts, no cookies, nothing sold or shared. https://iteradian.com/privacy",
   classix:
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
 };
@@ -7713,6 +7715,11 @@ export const extraRpcs = {
         url: "https://rpc.blockmachine.io",
         tracking: "none",
         trackingDetails: privacyStatement.blockmachine,
+      },
+      {
+        url: "https://rpc.iteradian.com/rpc/public/bittensor-evm",
+        tracking: "limited",
+        trackingDetails: privacyStatement.iteradian,
       },
     ],
   },
