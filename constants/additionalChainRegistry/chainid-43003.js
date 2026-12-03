@@ -1,5 +1,5 @@
 export const data = {
-  name: "LayerZero ATLAS Testnet",
+  name: "Zero [ATLAS] Testnet",
   chain: "ZERO",
   rpc: [],
   faucets: [],
@@ -12,5 +12,11 @@ export const data = {
   shortName: "zero-atlas-testnet",
   chainId: 43003,
   networkId: 43003,
-  explorers: [],
+  explorers: [
+    {
+      name: "Zero ATLAS Testnet Explorer",
+      url: "https://testnet.explorer.atlas.layerzero.network",
+      standard: "EIP3091",
+    },
+  ],
 };
