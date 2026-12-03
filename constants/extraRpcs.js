@@ -4141,6 +4141,9 @@ export const extraRpcs = {
       },
     ],
   },
+  22: {
+    rpcs: ["https://api.elastos.io/eid"],
+  },
   24: {
     rpcs: ["https://rpc.kardiachain.io"],
   },
