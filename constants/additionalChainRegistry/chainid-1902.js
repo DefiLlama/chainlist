@@ -21,7 +21,7 @@ export const data = {
     {
       "name": "Zebvix Testnet Scan",
       "url": "https://scan-testnet.zebvixchain.com",
-      "standard": "none"
+      "standard": "EIP3091"
     }
   ]
 }

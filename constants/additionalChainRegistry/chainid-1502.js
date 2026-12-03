@@ -21,7 +21,7 @@ export const data = {
     {
       "name": "Zebvix Scan",
       "url": "https://scan.zebvixchain.com",
-      "standard": "none"
+      "standard": "EIP3091"
     }
   ]
 }
