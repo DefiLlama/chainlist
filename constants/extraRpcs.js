@@ -6355,9 +6355,6 @@ export const extraRpcs = {
       },
     ],
   },
-  99999: {
-    rpcs: ["https://rpc.uschain.network"],
-  },
   100000: {
     rpcs: [],
     rpcWorking: false,
@@ -10208,7 +10205,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://rpc.testnet.lens.dev",
       {
         url: "https://lens-testnet.drpc.org",
         tracking: "none",
@@ -11242,15 +11238,6 @@ export const extraRpcs = {
         url: "wss://dothub.saxemberg.com",
         tracking: "none",
         trackingDetails: privacyStatement.Saxemberg,
-      },
-    ],
-  },
-  688689: {
-    rpcs: [
-      {
-        url: "https://rpc.evm.pharos.testnet.cosmostation.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.Cosmostation,
       },
     ],
   },
