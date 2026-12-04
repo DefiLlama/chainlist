@@ -289,6 +289,8 @@ export const privacyStatement = {
     "Ethras does not store RPC request bodies, wallet addresses or signed transactions in application request logs. Client IPs are used temporarily for rate limiting. https://ethras.org/privacy",
   classix:
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
+  nodely:
+    "Nodely runs these public RPCs on its own nodes in Finland and Germany, behind Cloudflare. No account, key, cookies or tracking scripts. Access logs record the client IP, time, JSON-RPC method name, status, size and user agent, never request parameters or response bodies; full IPs are kept up to 100 days for rate limiting, abuse prevention and debugging, then only a /24 (/48) prefix and a salted hash for usage statistics. Requests for data older than our pruned nodes keep are forwarded to dRPC without the client IP or headers. Nothing is sold or shared. https://nodely.io/legal/public-rpc",
 };
 
 export const extraRpcs = {
@@ -581,6 +583,16 @@ export const extraRpcs = {
         url: "https://ethras.org/public/ethereum",
         tracking: "limited",
         trackingDetails: privacyStatement.ethras,
+      },
+      {
+        url: "https://eth.nodely.dev",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
+      },
+      {
+        url: "wss://eth.nodely.dev/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
       },
     ],
   },
@@ -6308,6 +6320,16 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://base.nodely.dev",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
+      },
+      {
+        url: "wss://base.nodely.dev/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
+      },
     ],
   },
   11235: {
@@ -10940,6 +10962,16 @@ export const extraRpcs = {
         url: "https://arc.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
+      },
+      {
+        url: "https://arc.nodely.dev",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
+      },
+      {
+        url: "wss://arc.nodely.dev/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
       },
     ],
   },
