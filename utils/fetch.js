@@ -39,6 +39,11 @@ function removeEndingSlash(rpc) {
 // chain list from scripts/generate-provider-rpcs.mjs
 const verifiedProviders = rpcProviders.map((p) => ({ ...p, chains: new Set(providerRpcChainIds[p.key] ?? []) }));
 
+// Retired endpoints that are still present in the upstream chain registry.
+const excludedRpcUrls = {
+  8453: ["https://developer-access-mainnet.base.org"],
+};
+
 export function populateChain(chain, chainTvls) {
   let rpcs = (allExtraRpcs[chain.chainId]?.rpcs ?? []).map(removeEndingSlashObject);
 
@@ -72,7 +77,8 @@ export function populateChain(chain, chainTvls) {
     rpcs = [...rpcs, { url: provider.rpcUrl(chain.chainId), tracking: provider.tracking, trackingDetails }];
   }
 
-  chain.rpc = rpcs;
+  const excludedUrls = excludedRpcUrls[chain.chainId];
+  chain.rpc = excludedUrls ? rpcs.filter((rpc) => !excludedUrls.includes(rpc.url)) : rpcs;
 
   const chainSlug = chainIds[chain.chainId];
 
