@@ -6308,6 +6308,12 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+            {
+        url: "https://base-public-rpc.gallonconnor2.workers.dev",
+        tracking: "limited",
+        trackingDetails: "Public RPC proxy on Cloudflare Workers. Cloudflare processes request metadata such as IP addresses under its own privacy policy.",
+      },
+
     ],
   },
   11235: {
