@@ -4362,6 +4362,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.etcnetworkinfo,
       },
+      {
+        url: "https://ethereum-classic-testnet.gateway.tatum.io",
+        tracking: "yes",
+        trackingDetails: privacyStatement.tatum,
+      },
     ],
   },
   64: {
