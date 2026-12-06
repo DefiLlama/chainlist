@@ -1266,11 +1266,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.chainpulse,
       },
-      {
-        url: "https://bsc-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   900000: {
@@ -1732,11 +1727,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.ankr,
       },
-      {
-        url: "https://iota-mainnet.gateway.tatum.io/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   1075: {
@@ -1751,11 +1741,6 @@ export const extraRpcs = {
         url: "https://rpc.ankr.com/iota_evm_testnet",
         tracking: "none",
         trackingDetails: privacyStatement.ankr,
-      },
-      {
-        url: "https://iota-testnet.gateway.tatum.io/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -2120,11 +2105,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
       },
-      {
-        url: "https://arbitrum-one-sepolia.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   8217: {
@@ -2481,11 +2461,6 @@ export const extraRpcs = {
         url: "https://endpoints.omniatech.io/v1/aurora/testnet/public",
         tracking: "none",
         trackingDetails: privacyStatement.omnia,
-      },
-      {
-        url: "https://aurora-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -2882,11 +2857,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
       },
-      {
-        url: "https://optimism-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   2330: {
@@ -3160,11 +3130,6 @@ export const extraRpcs = {
         url: " https://endpoints.omniatech.io/v1/gnosis/chiado/public",
         tracking: "none",
         trackingDetails: privacyStatement.omnia,
-      },
-      {
-        url: "https://gnosis-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -3537,7 +3502,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.blastapi,
       },
       {
-        url: "https://rootstock-mainnet.gateway.tatum.io",
+        url: "https://rsk-mainnet.gateway.tatum.io",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
       },
@@ -3728,11 +3693,6 @@ export const extraRpcs = {
       "https://smartbch.fountainhead.cash/mainnet",
       "https://global.uat.cash",
       "https://rpc.uatvo.com",
-      {
-        url: "https://bch-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   19: {
@@ -4264,11 +4224,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.pluginrpc,
       },
-      {
-        url: "https://xdc-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   58: {
@@ -4361,11 +4316,6 @@ export const extraRpcs = {
         url: "https://geth-mordor.etc-network.info",
         tracking: "limited",
         trackingDetails: privacyStatement.etcnetworkinfo,
-      },
-      {
-        url: "https://ethereum-classic-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -4863,11 +4813,6 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails: privacyStatement.Chainlink,
       },
-      {
-        url: "https://hyperevm-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   1001: {
@@ -5039,11 +4984,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.onfinality,
       },
-      {
-        url: "https://zksync-sepolia.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   324: {
@@ -5155,11 +5095,6 @@ export const extraRpcs = {
         url: "https://xlayer-mainnet.rpc.sentio.xyz",
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
-      },
-      {
-        url: "https://xlayer-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -5326,11 +5261,6 @@ export const extraRpcs = {
       //   tracking: "limited",
       //   trackingDetails: privacyStatement.ankr,
       // },
-      {
-        url: "https://doge-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   2021: {
@@ -5360,11 +5290,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
-      {
-        url: "https://mocachain-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   222888: {
@@ -5378,11 +5303,6 @@ export const extraRpcs = {
         url: "wss://moca-testnet.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://mocachain-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -6156,11 +6076,6 @@ export const extraRpcs = {
         url: "https://base-sepolia.rpc.sentio.xyz",
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
-      },
-      {
-        url: "https://base-sepolia.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -7042,11 +6957,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://spicy-rpc.chiliz.com",
-      {
-        url: "https://chiliz-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   420666: {
@@ -9404,11 +9314,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.thyme,
       },
-      {
-        url: "https://unichain-sepolia.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   50312: {
@@ -10434,11 +10339,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
-      {
-        url: "https://abstract-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   80069: {
@@ -10462,11 +10362,6 @@ export const extraRpcs = {
         url: "https://berachain-bepolia.therpc.io",
         tracking: "limited",
         trackingDetails: privacyStatement.therpc,
-      },
-      {
-        url: "https://berachain-bepolia.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -10556,11 +10451,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
-      {
-        url: "https://rootstock-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   713715: {
@@ -10632,11 +10522,6 @@ export const extraRpcs = {
         url: "public-trx-mainnet.fastnode.io",
         tracking: "none",
         trackingDetails: privacyStatement.fastnode,
-      },
-      {
-        url: "https://tron-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
       {
         url: "https://tron.rpc.sentio.xyz",
@@ -10939,11 +10824,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
       },
-      {
-        url: "https://katana-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   737373: {
@@ -10957,11 +10837,6 @@ export const extraRpcs = {
         url: "wss://katana-testnet.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://katana-bokuto.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -11189,11 +11064,6 @@ export const extraRpcs = {
         url: "wss://sonic-testnet-v2.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://sonic-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -11526,11 +11396,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      {
-        url: "https://flare-coston.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   18: {
@@ -11680,11 +11545,6 @@ export const extraRpcs = {
         url: "https://flare-testnet.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://flare-coston2.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -12161,11 +12021,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.nodeflare,
       },
-      {
-        url: "https://hyperevm-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   1007: {
@@ -12372,11 +12227,6 @@ export const extraRpcs = {
         url: "https://lb.routeme.sh/rpc/evm/1952",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
-      },
-      {
-        url: "https://xlayer-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -12891,11 +12741,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      {
-        url: "https://megaeth-timothy.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   6398: {
@@ -13246,11 +13091,6 @@ export const extraRpcs = {
         url: "https://lb.routeme.sh/rpc/evm/9746",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
-      },
-      {
-        url: "https://plasma-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -13675,11 +13515,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      {
-        url: "https://oasis-emerald.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   42431: {
@@ -14102,11 +13937,6 @@ export const extraRpcs = {
         url: "https://lb.routeme.sh/rpc/evm/98867",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
-      },
-      {
-        url: "https://plume-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -14693,11 +14523,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      {
-        url: "https://lumia-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   1020352220: {
@@ -14994,11 +14819,6 @@ export const extraRpcs = {
         url: "wss://robinhood-sepolia-rpc.publicnode.com",
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
-      },
-      {
-        url: "https://robinhood-testnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
