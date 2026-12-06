@@ -830,11 +830,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.therpc,
       },
-      {
-        url: "https://fantom-testnet.gateway.tatum.io/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   4058: {
@@ -893,6 +888,11 @@ export const extraRpcs = {
         url: "wss://avalanche-fuji.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
+      },
+      {
+        url: "https://avalanche-testnet.gateway.tatum.io",
+        tracking: "yes",
+        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -1727,11 +1727,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.ankr,
       },
-      {
-        url: "https://iota-mainnet.gateway.tatum.io/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   1075: {
@@ -1746,11 +1741,6 @@ export const extraRpcs = {
         url: "https://rpc.ankr.com/iota_evm_testnet",
         tracking: "none",
         trackingDetails: privacyStatement.ankr,
-      },
-      {
-        url: "https://iota-testnet.gateway.tatum.io/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -2206,11 +2196,6 @@ export const extraRpcs = {
         url: "https://harmony.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
-      },
-      {
-        url: "https://one-mainnet-s0.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
       {
         url: "wss://harmony.api.pocket.network",
@@ -3708,11 +3693,6 @@ export const extraRpcs = {
       "https://smartbch.fountainhead.cash/mainnet",
       "https://global.uat.cash",
       "https://rpc.uatvo.com",
-      {
-        url: "https://bch-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   19: {
@@ -4029,11 +4009,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.blastapi,
       },
-      {
-        url: "https://palm-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   7: {
@@ -4287,11 +4262,6 @@ export const extraRpcs = {
         url: "https://api.evm.eosnetwork.com",
         tracking: "yes",
         trackingDetails: privacyStatement.eosnetwork,
-      },
-      {
-        url: "https://eos-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -5291,11 +5261,6 @@ export const extraRpcs = {
       //   tracking: "limited",
       //   trackingDetails: privacyStatement.ankr,
       // },
-      {
-        url: "https://doge-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   2021: {
@@ -7747,11 +7712,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://testnet.evm.nodes.onflow.org",
-      {
-        url: "https://flow-testnet.gateway.tatum.io/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   747: {
@@ -7762,11 +7722,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://mainnet.evm.nodes.onflow.org",
-      {
-        url: "https://flow-mainnet.gateway.tatum.io/",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
-      },
     ],
   },
   1707: {
@@ -8634,11 +8589,6 @@ export const extraRpcs = {
         url: "https://lisk.gateway.tenderly.co",
         tracking: "yes",
         trackingDetails: privacyStatement.tenderly,
-      },
-      {
-        url: "https://lisk-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
     ],
   },
@@ -10572,11 +10522,6 @@ export const extraRpcs = {
         url: "public-trx-mainnet.fastnode.io",
         tracking: "none",
         trackingDetails: privacyStatement.fastnode,
-      },
-      {
-        url: "https://tron-mainnet.gateway.tatum.io",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tatum,
       },
       {
         url: "https://tron.rpc.sentio.xyz",
