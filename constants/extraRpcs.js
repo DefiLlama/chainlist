@@ -2280,41 +2280,16 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       {
-        url: "https://blast.gateway.tenderly.co",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tenderly,
-      },
-      {
         url: "https://rpc.owlracle.info/blast/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
-      },
-      {
-        url: "https://blast-public.nodies.app",
-        tracking: "limited",
-        trackingDetails: privacyStatement.nodies,
       },
       {
         url: "https://blast.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
       },
-      {
-        url: "https://api-blast-mainnet-archive.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
-        tracking: "limited",
-        trackingDetails: privacyStatement.dwellir,
-      },
-      {
-        url: "https://blast-mainnet.rpc.sentio.xyz",
-        tracking: "limited",
-        trackingDetails: privacyStatement.sentio,
-      },
 
-      {
-        url: "https://rpc.swiftnodes.io/rpc/blast",
-        tracking: "limited",
-        trackingDetails: privacyStatement.swiftnodes,
-      },
       {
         url: "wss://blast.api.pocket.network",
         tracking: "none",
