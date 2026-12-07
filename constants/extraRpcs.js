@@ -14985,6 +14985,9 @@ export const extraRpcs = {
   52402: {
     rpcs: ["https://rpc1.quinvium.com"],
   },
+  21004: {
+    rpcs: ["https://irpc.aah.name"],
+  },
 };
 
 export default extraRpcs;
