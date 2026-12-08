@@ -290,7 +290,7 @@ export const privacyStatement = {
   classix:
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
   chainlove:
-    "Chain.Love does not collect any information for anonymous rate-limited request, but may temporarily collect IP addresses of registered users for security purposes.",
+    "For anonymous requests we do not collect any identifying data that lasts longer than 1 minute for the purpose of rate limiting. For registered users we may collect additional data for providing advanced security features.",
 };
 
 export const extraRpcs = {
