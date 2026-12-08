@@ -4,7 +4,9 @@ export const data = {
     "rpc": [
         "https://rpc.virbicoin.com"
     ],
-    "faucets": [],
+    "faucets": [
+        "https://pool.virbicoin.com/faucet"
+    ],
     "nativeCurrency": {
         "name": "VBC",
         "symbol": "VBC",
