@@ -202,6 +202,7 @@ export default {
   "7119": "sentrix",
   "7171": "bitrock",
   "7200": "exsat",
+  "7217": "qsc",
   "7332": "horizen eon",
   "7560": "cyber",
   "7700": "canto",
