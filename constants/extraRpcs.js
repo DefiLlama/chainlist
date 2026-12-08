@@ -289,6 +289,8 @@ export const privacyStatement = {
     "Ethras does not store RPC request bodies, wallet addresses or signed transactions in application request logs. Client IPs are used temporarily for rate limiting. https://ethras.org/privacy",
   classix:
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
+  chainlove:
+    "Chain.Love does not collect any information for anonymous rate-limited request, but may temporarily collect IP addresses of registered users for security purposes.",
 };
 
 export const extraRpcs = {
@@ -7083,7 +7085,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://api.node.glif.io",
+      {
+        url: "https://filecoin.chain.love",
+        tracking: "none",
+        trackingDetails: privacyStatement.chainlove
+      },        
       "https://node.filutils.com/rpc/v1",
       {
         url: "https://rpc.ankr.com/filecoin",
@@ -7095,7 +7101,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.ChainUpCloud,
       },
-      "https://api.chain.love/rpc/v1",
       {
         url: "https://filecoin.drpc.org",
         tracking: "none",
@@ -7125,6 +7130,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.ChainUpCloud,
       },
+      {
+        url: "https://calibration.filecoin.chain.love",
+        tracking: "none",
+        trackingDetails: privacyStatement.chainlove,
+      }
     ],
   },
   13000: {
