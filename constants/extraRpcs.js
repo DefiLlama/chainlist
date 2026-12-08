@@ -289,6 +289,8 @@ export const privacyStatement = {
     "Ethras does not store RPC request bodies, wallet addresses or signed transactions in application request logs. Client IPs are used temporarily for rate limiting. https://ethras.org/privacy",
   classix:
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
+  oysbio:
+    "OysBio runs its public RPC on its own nodes behind a gateway, with Cloudflare in front. Request bodies, wallet addresses and transaction parameters are not logged. The gateway records the method names, size, status and timing of each request with a salted hash of the client IP; the web server in front records the client IP for rate limiting and abuse protection. Both logs are deleted after 14 days. Nothing is sold or shared, and no third-party analytics run on the RPC. https://docs.oys.bio/rpc#privacy",
 };
 
 export const extraRpcs = {
@@ -14984,6 +14986,34 @@ export const extraRpcs = {
   },
   52402: {
     rpcs: ["https://rpc1.quinvium.com"],
+  },
+  69797: {
+    rpcs: [
+      {
+        url: "https://rpc.oys.bio",
+        tracking: "limited",
+        trackingDetails: privacyStatement.oysbio,
+      },
+      {
+        url: "wss://rpc.oys.bio/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.oysbio,
+      },
+    ],
+  },
+  69798: {
+    rpcs: [
+      {
+        url: "https://testnet-rpc.oys.bio",
+        tracking: "limited",
+        trackingDetails: privacyStatement.oysbio,
+      },
+      {
+        url: "wss://testnet-rpc.oys.bio/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.oysbio,
+      },
+    ],
   },
 };
 
