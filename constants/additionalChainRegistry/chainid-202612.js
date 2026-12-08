@@ -1,0 +1,25 @@
+export const data = {
+  "name": "blocLabs Network",
+  "chain": "BLOC",
+  "rpc": [
+    "https://rpc.bloclabs.io"
+  ],
+  "features": [{ "name": "EIP155" }],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "blocLabs Gas",
+    "symbol": "bGAS",
+    "decimals": 18
+  },
+  "infoURL": "https://bloclabs.io",
+  "shortName": "bloclabs",
+  "chainId": 202612,
+  "networkId": 202612,
+  "explorers": [
+    {
+      "name": "blocLabs Network Explorer",
+      "url": "https://explorer.bloclabs.io",
+      "standard": "none"
+    }
+  ]
+}
