@@ -4702,11 +4702,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.PulseChainRpc,
       },
       {
-        url: "https://rpc.hairylabs.io",
-        tracking: "none",
-        trackingDetails: privacyStatement.hairylabs,
-      },
-      {
         url: "wss://rpc.hairylabs.io/ws",
         tracking: "none",
         trackingDetails: privacyStatement.hairylabs,
