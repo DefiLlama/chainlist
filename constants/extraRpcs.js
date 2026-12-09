@@ -2203,11 +2203,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.owlracle,
       },
       {
-        url: "https://harmony.api.pocket.network",
-        tracking: "none",
-        trackingDetails: privacyStatement.pokt,
-      },
-      {
         url: "https://one-mainnet-s0.gateway.tatum.io",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
