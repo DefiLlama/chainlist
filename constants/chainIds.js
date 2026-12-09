@@ -283,6 +283,7 @@ export default {
   "71402": "godwoken",
   "72957": "rayls",
   "73571": "seleman",
+  "77707": "micin",
   "78887": "lung",
   "80094": "berachain",
   "81224": "codex",
