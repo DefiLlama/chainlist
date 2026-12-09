@@ -1,5 +1,5 @@
 export const data = {
-  "name": "Atheron Lab Testnet",
+  "name": "ATON Lab",
   "chain": "ATON",
   "rpc": [
     "https://wallet-rpc-lab.aton-chain.com/wallet",
@@ -16,11 +16,11 @@ export const data = {
   "shortName": "aton-lab",
   "chainId": 28667,
   "networkId": 28667,
-  "icon": "atheronlab",
+  "icon": "atonlab",
   "explorers": [{
-    "name": "Atheron Lab Explorer",
+    "name": "ATON Lab Explorer",
     "url": "https://explorer.aton-chain.com/lab",
-    "icon": "atheronlab",
+    "icon": "atonlab",
     "standard": "EIP3091"
   }]
 }
