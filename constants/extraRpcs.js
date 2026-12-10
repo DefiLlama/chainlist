@@ -7111,6 +7111,7 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails: privacyStatement.lava,
       },
+      "https://rpc.swiftnodes.io/rpc/filecoin",
     ],
   },
   314159: {
