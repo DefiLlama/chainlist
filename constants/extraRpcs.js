@@ -4077,6 +4077,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/flare",
     ],
   },
   15: {
