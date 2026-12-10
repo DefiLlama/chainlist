@@ -10360,6 +10360,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.hgraph,
       },
+      "https://rpc.swiftnodes.io/rpc/hedera",
     ],
   },
   296: {
