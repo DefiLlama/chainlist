@@ -9454,6 +9454,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
       },
+      "https://rpc.swiftnodes.io/rpc/ink",
     ],
   },
   3441006: {
