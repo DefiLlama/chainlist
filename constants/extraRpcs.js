@@ -2994,11 +2994,6 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails: privacyStatement.thirdweb,
       },
-      {
-        url: "https://metis-andromeda.gateway.tenderly.co",
-        tracking: "yes",
-        trackingDetails: privacyStatement.tenderly,
-      },
       "https://api.blockeden.xyz/metis/67nCBdZQSH9z3YqDDjdm",
 
       {
