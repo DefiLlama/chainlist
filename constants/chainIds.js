@@ -290,6 +290,7 @@ export default {
   "81457": "blast",
   "88001": "azore",
   "88088": "plus",
+  "88808": "receh",
   "88888": "chiliz",
   "97477": "doma",
   "97741": "pepu",
