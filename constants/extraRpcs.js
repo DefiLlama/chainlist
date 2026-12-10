@@ -10480,6 +10480,7 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails: privacyStatement.tenderly,
       },
+      "https://rpc.swiftnodes.io/rpc/ronin",
     ],
   },
   31: {
