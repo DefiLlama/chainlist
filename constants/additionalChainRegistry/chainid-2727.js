@@ -1,20 +1,20 @@
 export const data = {
-  name: "Mind Chain Testnet",
-  chain: "MIND",
+  name: "MindChain Testnet",
+  chain: "MindChain",
   rpc: ["https://testnet-rpc.mwchain.io"],
-  faucets: [],
+  faucets: ["https://testnet.mwscan.io/faucet"],
   nativeCurrency: {
-    name: "Nila Token",
+    name: "NILA Coin",
     symbol: "NILA",
     decimals: 18,
   },
   features: [{ name: "EIP155" }, { name: "EIP1559" }],
-  shortName: "mindt",
+  shortName: "mw",
   chainId: 2727,
   networkId: 2727,
   explorers: [
     {
-      name: "Mind Chain Testnet explorer",
+      name: "MindChain Testnet explorer",
       url: "https://testnet.mwscan.io",
       standard: "EIP3091",
     },
