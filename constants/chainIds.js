@@ -101,6 +101,7 @@ export default {
   "690": "redstone",
   "698": "matchain",
   "714": "eden",
+  "717": "scar",
   "747": "flow",
   "757": "capx chain",
   "820": "callisto",
