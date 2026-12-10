@@ -104,6 +104,7 @@ export default {
   "747": "flow",
   "757": "capx chain",
   "820": "callisto",
+  "3864": "haust",
   "8379": "bery",
   "841": "taraxa",
   "888": "wanchain",
