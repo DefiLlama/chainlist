@@ -4,6 +4,9 @@ export const data = {
   "rpc": [
     "wss://vflow-rpc.zkverify.io",
     "https://vflow-rpc.zkverify.io",
+    "wss://vflow-rpc.n.dwellir.com",
+    "https://vflow-rpc.n.dwellir.com",
+    "https://rpc.ankr.com/vflow_mainnet",
   ],
   "faucets": [],
   "nativeCurrency": {
@@ -11,7 +14,7 @@ export const data = {
     "symbol": "VFY",
     "decimals": 18
   },
-  "features": [{ "name": "EIP1559" }],
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
   "infoURL": "https://zkverify.io",
   "shortName": "vfl",
   "chainId": 1408,
