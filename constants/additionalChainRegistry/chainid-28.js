@@ -1,0 +1,26 @@
+export const data = {
+  "name": "Scar",
+  "chain": "SCAR",
+  "icon": "scar",
+  "status": "active",
+  "rpc": ["https://scar.network/rpc", "https://rpc.scar.network/"],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "SCAR",
+    "symbol": "SCAR",
+    "decimals": 18
+  },
+  "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
+  "infoURL": "https://scar.network/",
+  "shortName": "scar",
+  "chainId": 28,
+  "networkId": 28,
+  "redFlags": ["reusedChainId"],
+  "explorers": [
+    {
+      "name": "Scar Explorer",
+      "url": "https://explorer.scar.network/chain-28",
+      "standard": "none"
+    }
+  ]
+};
