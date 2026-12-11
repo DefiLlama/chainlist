@@ -1,3 +1,4 @@
+// qa-rpc-tidy: re-verify endpoint
 export const data = {
     "name": "ETHW-mainnet",
     "chain": "ETHW",
