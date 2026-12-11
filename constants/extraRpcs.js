@@ -3044,7 +3044,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       "https://rpc.gnosischain.com",
-      "https://xdai-archive.blockscout.com",
       {
         url: "https://gnosis-public.nodies.app",
         tracking: "limited",
