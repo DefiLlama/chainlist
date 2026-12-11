@@ -9,6 +9,7 @@ export default {
   "20": "elastos",
   "24": "kardia",
   "25": "cronos",
+  "28": "scar",
   "30": "rsk",
   "31": "trsk",
   "40": "telos",
