@@ -167,6 +167,8 @@ export default {
   "3109": "svm",
   "3282": "irys",
   "3338": "peaq",
+  "3355": "aetron",
+  "3356": "aetron",
   "3637": "botanix",
   "3721": "xone chain",
   "3776": "astar zkevm",
