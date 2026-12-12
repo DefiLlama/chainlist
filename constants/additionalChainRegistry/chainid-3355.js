@@ -1,7 +1,7 @@
 export const data = {
   name: "AETRON Mainnet",
   chain: "AETRON",
-  rpc: ["https://entrypoint-mainnet.aetron.ai/"],
+  rpc: ["https://entrypoint-mainnet.aetron.ai/eth"],
   faucets: [],
   nativeCurrency: {
     name: "AETRON",
