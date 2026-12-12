@@ -23,6 +23,11 @@ export const data = {
       url: "https://robinscanner.com",
       standard: "EIP3091",
     },
+    {
+      name: "hoodini",
+      url: "https://explorer.hoodini.sh",
+      standard: "EIP3091",
+    },
   ],
   status: "active",
 };
