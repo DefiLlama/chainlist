@@ -474,11 +474,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.tokenview,
       },
       {
-        url: "https://rpc.polysplit.cloud/v1/chain/1",
-        tracking: "none",
-        trackingDetails: privacyStatement.polysplit,
-      },
-      {
         url: "https://ethereum-mainnet.gateway.tatum.io",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
@@ -1106,11 +1101,6 @@ export const extraRpcs = {
         url: "https://services.tokenview.io/vipapi/nodeservice/bsc?apikey=gVFJX5OyPdc2kHH7youg",
         tracking: "yes",
         trackingDetails: privacyStatement.tokenview,
-      },
-      {
-        url: "https://rpc.polysplit.cloud/v1/chain/56",
-        tracking: "none",
-        trackingDetails: privacyStatement.polysplit,
       },
       {
         url: "https://bsc-mainnet.gateway.tatum.io",
