@@ -2653,6 +2653,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/worldchain",
     ],
   },
   4801: {
