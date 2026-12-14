@@ -1592,10 +1592,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.rpcfree,
       },
       {
-        url: "https://rpc.satelink.network/rpc/polygon",
-       tracking: "none",
-      },
-      {
         url: "wss://poly.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
