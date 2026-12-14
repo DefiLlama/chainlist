@@ -1587,11 +1587,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.sentio,
       },
       {
-        url: "https://rpcfree.com/polygon-rpc",
-        tracking: "limited",
-        trackingDetails: privacyStatement.rpcfree,
-      },
-      {
         url: "https://rpc.satelink.network/rpc/polygon",
        tracking: "none",
       },
@@ -1956,11 +1951,6 @@ export const extraRpcs = {
         url: "https://rpc.swiftnodes.io/rpc/arbitrum",
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
-      },
-      {
-        url: "https://rpcfree.com/arbitrum-rpc",
-        tracking: "limited",
-        trackingDetails: privacyStatement.rpcfree,
       },
       {
         url: "https://arbitrum-one-mainnet.gateway.tatum.io",
@@ -6277,11 +6267,6 @@ export const extraRpcs = {
         url: "https://rpc.swiftnodes.io/rpc/base",
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
-      },
-      {
-        url: "https://rpcfree.com/base-rpc",
-        tracking: "limited",
-        trackingDetails: privacyStatement.rpcfree,
       },
       {
         url: "https://rpc.degenprotocol.io/base",
