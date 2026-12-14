@@ -4627,7 +4627,6 @@ export const extraRpcs = {
           "No IP addresses or user identifiers are stored. Transactions you submit are forwarded to public RPC providers and to the operator's own PulseChain node, which can see them. Rate limited.",
       },
       "https://rpc.gigatheminter.com",
-      "https://rpc-pulsechain.g4mm4.io",
       "https://evex.cloud/pulserpc",
       "wss://evex.cloud/pulsews",
       {
@@ -7006,7 +7005,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
       },
-      "https://rpc-testnet-pulsechain.g4mm4.io",
     ],
   },
   10086: {
