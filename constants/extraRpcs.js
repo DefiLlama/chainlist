@@ -8283,6 +8283,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
       },
+      "https://rpc.swiftnodes.io/rpc/bob",
     ],
   },
   42: {
