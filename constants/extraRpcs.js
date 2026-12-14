@@ -12078,6 +12078,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.nodeflare,
       },
+      "https://rpc.swiftnodes.io/rpc/hyperliquid",
     ],
   },
   1007: {
