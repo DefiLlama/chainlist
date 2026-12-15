@@ -4955,7 +4955,7 @@ export const extraRpcs = {
       "https://nodes.halo.land",
     ],
   },
-  300: {
+  312: {
     rpcs: [
       {
         url: "https://lb.routeme.sh/rpc/evm/300",
@@ -4977,6 +4977,16 @@ export const extraRpcs = {
         url: "https://zksync-sepolia.api.onfinality.io/public",
         tracking: "limited",
         trackingDetails: privacyStatement.onfinality,
+      },
+      {
+        url: "wss://zksync-sepolia.drpc.org,
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
+      },
+      {
+        url: "https://zksync-sepolia.drpc.org",
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
       },
     ],
   },
