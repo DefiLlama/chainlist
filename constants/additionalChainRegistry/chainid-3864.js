@@ -1,7 +1,7 @@
 export const data = {
     "name": "Haust Network",
     "chain": "HAUST",
-    "icon": "https://icons.llamao.fi/icons/chains/rsz_haust.jpg",
+    "icon": "ipfs://QmXVnvLrEEj9Nev2r67Z1tRc1jLDeqC3y95thAkEiCyjwb",
     "rpc": [
       "https://rpc.haust.gateway.fm",
       "wss://rpc.haust.gateway.fm/ws"
