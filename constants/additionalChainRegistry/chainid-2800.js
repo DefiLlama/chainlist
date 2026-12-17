@@ -1,7 +1,7 @@
 export const data = {
   name: "AERE Network",
   chain: "AERE",
-  rpc: ["https://rpc.aere.network"],
+  rpc: ["https://rpc.aere.network", "https://rpc2.aere.network", "wss://wss.aere.network"],
   faucets: [],
   nativeCurrency: {
     name: "AERE",
