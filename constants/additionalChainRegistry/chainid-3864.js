@@ -1,10 +1,10 @@
 export const data = {
     "name": "Haust Network",
     "chain": "HAUST",
-    "icon": "https://ipfs.io/ipfs/QmXVnvLrEEj9Nev2r67Z1tRc1jLDeqC3y95thAkEiCyjwb",
+    "icon": "https://icons.llamao.fi/icons/chains/rsz_haust.jpg",
     "rpc": [
-      "https://haust-network-rpc.eu-north-2.gateway.fm/",
-      "wss://haust-network-rpc.eu-north-2.gateway.fm/ws"
+      "https://rpc.haust.gateway.fm",
+      "wss://rpc.haust.gateway.fm/ws"
     ],
     "features": [
         { "name": "EIP155" },

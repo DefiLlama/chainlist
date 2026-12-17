@@ -1,5 +1,5 @@
 export const data = {
-  name: "Zero System Zone",
+  name: "Zero [System Zone]",
   chain: "ZERO",
   rpc: [],
   faucets: [],

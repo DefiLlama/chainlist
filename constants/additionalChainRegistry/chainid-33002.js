@@ -1,7 +1,7 @@
 export const data = {
-  name: "Zero Interop Zone",
+  name: "Zero [EVM Zone]",
   chain: "ZERO",
-  rpc: [],
+  rpc: ["https://public.evm.zero.layerzero.network"],
   faucets: [],
   nativeCurrency: {
     name: "ZRO",
@@ -9,8 +9,14 @@ export const data = {
     decimals: 18,
   },
   infoURL: "https://layerzero.network",
-  shortName: "zero-interop",
+  shortName: "zero-evm",
   chainId: 33002,
   networkId: 33002,
-  explorers: [],
+  explorers: [
+    {
+      name: "Zero EVM Zone Explorer",
+      url: "https://explorer.evm.zero.layerzero.network",
+      standard: "EIP3091",
+    },
+  ],
 };
