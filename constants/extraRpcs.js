@@ -4413,10 +4413,6 @@ export const extraRpcs = {
       "wss://wss.bitkubchain.io",
     ],
   },
-  99: {
-    rpcs: [],
-    rpcWorking: false,
-  },
   101: {
     rpcs: [],
     websiteDead: true,
