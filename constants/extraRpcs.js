@@ -4343,7 +4343,14 @@ export const extraRpcs = {
     possibleRebrand: "It is now a Polkadot chain project renamed: Acuity being built on substrate",
   },
   77: {
-    rpcs: ["https://sokol.poa.network"],
+    rpcs: [
+      {
+        url: "https://rpc.poa.net",
+        tracking: "none",
+        trackingDetails:
+          "POA Network operates https://rpc.poa.net without analytics or IP tracking profiles; standard edge access logs are used solely for DDoS protection.",
+      },
+    ],
   },
   78: {
     rpcs: [
@@ -4405,9 +4412,6 @@ export const extraRpcs = {
       "https://rpc.bitkubchain.io",
       "wss://wss.bitkubchain.io",
     ],
-  },
-  99: {
-    rpcs: ["https://core.poanetwork.dev"],
   },
   101: {
     rpcs: [],
