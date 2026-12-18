@@ -293,6 +293,8 @@ export const privacyStatement = {
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
   blockvectra:
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+  taowarp:
+    "TaoWarp does not log or store wallet addresses, transaction payloads, or persistent IP logs. Client IPs are processed transiently for rate limiting and DDoS protection; traffic passes through Cloudflare Edge TLS. https://taowarp.com/llms.txt",
 };
 
 export const extraRpcs = {
@@ -7684,6 +7686,16 @@ export const extraRpcs = {
         url: "https://rpc.iteradian.com/rpc/public/bittensor-evm",
         tracking: "limited",
         trackingDetails: privacyStatement.iteradian,
+      },
+      {
+        url: "https://finney.taowarp.com",
+        tracking: "limited",
+        trackingDetails: privacyStatement.taowarp,
+      },
+      {
+        url: "wss://finney.taowarp.com",
+        tracking: "limited",
+        trackingDetails: privacyStatement.taowarp,
       },
     ],
   },
