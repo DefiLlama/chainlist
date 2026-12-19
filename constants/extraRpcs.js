@@ -5417,11 +5417,6 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails: privacyStatement.thirdweb,
       },
-      {
-        url: "https://api-zetachain-mainnet.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
-        tracking: "limited",
-        trackingDetails: privacyStatement.dwellir,
-      },
     ],
   },
   2025: {
@@ -7926,11 +7921,6 @@ export const extraRpcs = {
         url: "https://lb.routeme.sh/rpc/evm/1089",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
-      },
-      {
-        url: "https://humans-mainnet-evm.itrocket.net",
-        tracking: "none",
-        trackingDetails: privacyStatement.itrocket,
       },
     ],
   },
