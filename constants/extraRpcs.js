@@ -293,6 +293,8 @@ export const privacyStatement = {
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
   blockvectra:
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+  solidrpc:
+    "SolidRPC records request metadata including timestamp, chain, RPC method, response status, and byte count for service operation and usage analytics, but does not log RPC request bodies or responses. Cloudflare processes IP addresses for DDoS protection and edge rate limiting. https://solidrpc.io/privacy",
 };
 
 export const extraRpcs = {
@@ -585,6 +587,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/eth_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/1",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -1195,6 +1202,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
       },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/56",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
+      },
     ],
   },
   97: {
@@ -1385,6 +1397,11 @@ export const extraRpcs = {
         url: "https://rpc.driftguard.live/avax",
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/43114",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -1614,6 +1631,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/polygon_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/137",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -1986,6 +2008,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/arb_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/42161",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -2802,6 +2829,11 @@ export const extraRpcs = {
         url: "https://rpc.driftguard.live/op",
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/10",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -6280,6 +6312,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/base_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/8453",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -14804,6 +14841,11 @@ export const extraRpcs = {
         url: "https://robinhood.daybreak-rpc.network",
         tracking: "limited",
         trackingDetails: privacyStatement.daybreak,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/4663",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
