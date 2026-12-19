@@ -293,6 +293,8 @@ export const privacyStatement = {
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
   blockvectra:
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+  inkexplorer:
+    "Ink Explorer RPC is served by our own Ink nodes and keeps no request logs. Client IP addresses are never stored: rate limiting uses in-memory counters keyed by an HMAC of the address, whose random key exists only in memory and rotates every 24 hours. No cookies, accounts, API keys or analytics, and IP addresses are never linked to wallet addresses. Calls about blocks older than our nodes keep (about the last 10,000) are relayed to dRPC or PublicNode without the client's IP or headers. Traffic passes through Cloudflare for TLS and DDoS protection. https://rpc.inkexplorer.xyz/privacy",
 };
 
 export const extraRpcs = {
@@ -9377,6 +9379,16 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
       },
+      {
+        url: "https://rpc-sepolia.inkexplorer.xyz",
+        tracking: "none",
+        trackingDetails: privacyStatement.inkexplorer,
+      },
+      {
+        url: "wss://rpc-sepolia.inkexplorer.xyz",
+        tracking: "none",
+        trackingDetails: privacyStatement.inkexplorer,
+      },
     ],
   },
   57073: {
@@ -9426,6 +9438,16 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.publicnode,
       },
       "https://rpc.swiftnodes.io/rpc/ink",
+      {
+        url: "https://rpc.inkexplorer.xyz",
+        tracking: "none",
+        trackingDetails: privacyStatement.inkexplorer,
+      },
+      {
+        url: "wss://rpc.inkexplorer.xyz",
+        tracking: "none",
+        trackingDetails: privacyStatement.inkexplorer,
+      },
     ],
   },
   3441006: {
