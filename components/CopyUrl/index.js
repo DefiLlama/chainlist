@@ -1,7 +1,5 @@
 import { Popover, PopoverDisclosure, usePopoverStore } from "@ariakit/react/popover";
 import { useEffect, useState } from "react";
-import * as Fathom from "fathom-client";
-import { FATHOM_DROPDOWN_EVENTS_ID } from "../../hooks/useAnalytics";
 
 export default function CopyUrl({ url }) {
   const [open, setOpen] = useState(false);
@@ -27,9 +25,6 @@ export default function CopyUrl({ url }) {
               navigator.clipboard.writeText(url).then(
                 () => {
                   setOpen(true);
-                  if (url.includes("eth.llamarpc")) {
-                    Fathom.trackGoal(FATHOM_DROPDOWN_EVENTS_ID[1], 0);
-                  }
                 },
                 () => {
                   console.error(`Failed to copy ${url}`);
