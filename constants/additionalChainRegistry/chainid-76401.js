@@ -1,7 +1,10 @@
 export const data = {
-  "name": "LOG Chain",
-  "chain": "LOG",
-  rpc: ["https://rpc.uselog.xyz"],
+  name: "LOG Chain",
+  chain: "LOG",
+  rpc: [
+    "https://rpc.uselog.xyz",
+    "wss://ws.uselog.xyz",
+  ],
   faucets: [],
   nativeCurrency: {
     name: "LOG",
@@ -13,11 +16,18 @@ export const data = {
   shortName: "logchain",
   chainId: 76401,
   networkId: 76401,
-  icon: "https://uselog.xyz/assets/png/log-symbol-black.png",
-  explorers: [{
-    name: "LOG Chain Explorer",
-    url: "https://explorer.uselog.xyz",
-    icon: "https://uselog.xyz/assets/png/log-symbol-black.png",
-    standard: "EIP3091",
-  }],
+  icon: "logchain",
+  explorers: [
+    {
+      name: "LOG Scan (Blockscout)",
+      url: "https://scan.uselog.xyz",
+      icon: "blockscout",
+      standard: "EIP3091",
+    },
+    {
+      name: "LOG Chain Explorer",
+      url: "https://explorer.uselog.xyz",
+      standard: "EIP3091",
+    },
+  ],
 };
