@@ -2071,6 +2071,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      "https://rpc.swiftnodes.io/rpc/arbitrum-nova",
     ],
   },
   421614: {
@@ -3956,6 +3957,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
       },
+      "https://rpc.swiftnodes.io/rpc/syscoin",
     ],
   },
   5050: {
@@ -6326,6 +6328,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/haqq",
     ],
   },
   100000: {
@@ -10541,6 +10544,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
       },
+      "https://rpc.swiftnodes.io/rpc/tron-evm",
     ],
   },
 
@@ -10746,7 +10750,10 @@ export const extraRpcs = {
     rpcWorking: true,
   },
   5031: {
-    rpcs: ["https://somnia-rpc.publicnode.com"],
+    rpcs: [
+      "https://somnia-rpc.publicnode.com",
+      "https://rpc.swiftnodes.io/rpc/somnia",
+    ],
   },
   9745: {
     rpcs: [
@@ -10899,6 +10906,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/arc",
     ],
   },
   5042002: {
@@ -10965,6 +10973,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/shibarium",
     ],
   },
   1440000: {
@@ -12449,6 +12458,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
+      "https://rpc.swiftnodes.io/rpc/peaq",
     ],
   },
   3400: {
@@ -12629,6 +12639,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
+      "https://rpc.swiftnodes.io/rpc/tempo",
     ],
   },
   4337: {
@@ -14805,6 +14816,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.daybreak,
       },
+      "https://rpc.swiftnodes.io/rpc/robinhood",
     ],
   },
   46630: {
