@@ -16,7 +16,6 @@
     "@ariakit/react": "0.2.17",
     "@tanstack/react-query": "4.44.0",
     "axios": "1.16.0",
-    "fathom-client": "3.7.2",
     "next": "14.2.35",
     "next-intl": "2.22.1",
     "node-fetch": "2.7.0",
