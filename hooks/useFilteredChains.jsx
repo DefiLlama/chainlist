@@ -34,19 +34,22 @@ export const useFilteredChains = (chains) => {
 
   const finalChains = useMemo(() => {
     if (!chains?.length) return [];
-    
-    const matcher = chainToFilter.length > 0 ? createSearchMatcher(chainToFilter) : null;
+
+    const query = chainToFilter.trim();
+    const matcher = query ? createSearchMatcher(query) : null;
+    // Match eth_chainId values exactly so 0x1 doesn't also match chain 10.
+    const hexChainId = /^0x[0-9a-f]{1,64}$/i.test(query) ? BigInt(query).toString() : null;
 
     return chains.filter((chain) => {
       if (!includeTestnets && isTestnet(chain)) {
         return false;
       }
 
-      if (matcher && !matchesSearchTerm(chain, matcher)) {
-        return false;
-      }
-
-      return true;
+      return (
+        !matcher ||
+        (hexChainId !== null && chain.chainId.toString() === hexChainId) ||
+        matchesSearchTerm(chain, matcher)
+      );
     });
   }, [includeTestnets, chainToFilter, chains]);
 
