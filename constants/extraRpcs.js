@@ -14939,6 +14939,20 @@ export const extraRpcs = {
       },
     ],
   },
+  312: {
+    rpcs: [
+      {
+        url: "wss://zksync-sepolia.drpc.org",
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
+      },
+      {
+        url: "https://zksync-sepolia.drpc.org",
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
+      },
+    ],
+  },
 };
 
 export default extraRpcs;
