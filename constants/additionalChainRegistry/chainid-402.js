@@ -1,7 +1,8 @@
 export const data = {
-  "name": "Actumic Mainnet",
+  "name": "SwarmPocket",
+  "chain": "SWARMPOCKET",
   "rpc": [
-    "https://scan.actumic.com/rpc"
+    "https://scan.swarmpocket.com/rpc"
   ],
   "faucets": [],
   "nativeCurrency": {
@@ -13,16 +14,16 @@ export const data = {
     { "name": "EIP155" },
     { "name": "EIP1559" }
   ],
-  "infoURL": "https://actumic.com",
-  "shortName": "actumic",
+  "infoURL": "https://swarmpocket.com",
+  "shortName": "swarmpocket",
   "chainId": 402,
   "networkId": 402,
-  "icon": "actumic",
+  "icon": "swarmpocket",
   "explorers": [
     {
-      "name": "Actumic Explorer",
-      "url": "https://scan.actumic.com",
-      "icon": "actumic",
+      "name": "SwarmPocket Explorer",
+      "url": "https://scan.swarmpocket.com",
+      "icon": "swarmpocket",
       "standard": "EIP3091"
     }
   ],
