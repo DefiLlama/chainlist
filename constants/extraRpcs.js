@@ -1,4 +1,6 @@
 export const privacyStatement = {
+  holosol:
+    "Holosol does not store IP addresses, request bodies, or user PII. Aggregate telemetry uses salted 60-minute counters only. eth_chainId health probes are free; paid JSON-RPC calls settle pay-per-call via x402 v2 with no API keys or signup. https://holosol.xyz/llms.txt",
   xrpc:
     "XRPC.CL operates zero-log public RPC endpoints on sovereign infrastructure in Chile. We do not store IP addresses, request bodies, wallet addresses or transaction metadata. Anonymous rate limiting uses the client IP in memory only for the current window. Metrics are aggregate counters only (network, method, outcome). No KYC required. https://xrpc.cl/tos.html",
   beam:
@@ -587,6 +589,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/eth_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://holosol.xyz/evm/ethereum",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
       },
     ],
   },
@@ -1197,6 +1204,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
       },
+      {
+        url: "https://holosol.xyz/evm/bnb",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
+      },
     ],
   },
   97: {
@@ -1387,6 +1399,11 @@ export const extraRpcs = {
         url: "https://rpc.driftguard.live/avax",
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://holosol.xyz/evm/avalanche",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
       },
     ],
   },
@@ -1616,6 +1633,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/polygon_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://holosol.xyz/evm/polygon",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
       },
     ],
   },
@@ -1988,6 +2010,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/arb_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://holosol.xyz/evm/arbitrum",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
       },
     ],
   },
@@ -2804,6 +2831,11 @@ export const extraRpcs = {
         url: "https://rpc.driftguard.live/op",
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://holosol.xyz/evm/optimism",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
       },
     ],
   },
@@ -4508,6 +4540,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
       },
+      {
+        url: "https://holosol.xyz/evm/monad",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
+      },
     ],
   },
   163: {
@@ -5094,6 +5131,11 @@ export const extraRpcs = {
         url: "https://xlayer-mainnet.rpc.sentio.xyz",
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
+      },
+      {
+        url: "https://holosol.xyz/evm/xlayer",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
       },
     ],
   },
@@ -6271,6 +6313,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/base_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://holosol.xyz/evm/base",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
       },
     ],
   },
@@ -9224,6 +9271,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
       },
+      {
+        url: "https://holosol.xyz/evm/sei",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
+      },
     ],
   },
   130: {
@@ -12016,6 +12068,11 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodeflare,
       },
       "https://rpc.swiftnodes.io/rpc/hyperliquid",
+      {
+        url: "https://holosol.xyz/evm/hyperevm",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
+      },
     ],
   },
   1007: {
@@ -14794,6 +14851,11 @@ export const extraRpcs = {
         url: "https://robinhood.daybreak-rpc.network",
         tracking: "limited",
         trackingDetails: privacyStatement.daybreak,
+      },
+      {
+        url: "https://holosol.xyz/evm/robinhood",
+        tracking: "none",
+        trackingDetails: privacyStatement.holosol,
       },
     ],
   },
