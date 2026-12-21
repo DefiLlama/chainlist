@@ -5355,11 +5355,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       {
-        url: "https://zetachain-athens-evm.blockpi.network/v1/rpc/public",
-        tracking: "limited",
-        trackingDetails: privacyStatement.blockpi,
-      },
-      {
         url: "https://7001.rpc.thirdweb.com",
         tracking: "yes",
         trackingDetails: privacyStatement.thirdweb,
@@ -5387,11 +5382,6 @@ export const extraRpcs = {
         url: "https://lb.routeme.sh/rpc/evm/7000",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
-      },
-      {
-        url: "https://zetachain-evm.blockpi.network/v1/rpc/public",
-        tracking: "limited",
-        trackingDetails: privacyStatement.blockpi,
       },
       {
         url: "https://zetachain-mainnet.g.allthatnode.com/archive/evm",
