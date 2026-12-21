@@ -1403,6 +1403,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://public-avax-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
+      },
     ],
   },
   250: {
@@ -4542,6 +4547,11 @@ export const extraRpcs = {
         url: "https://rpc.swiftnodes.io/rpc/monad",
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
+      },
+      {
+        url: "https://public-monad-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
@@ -10944,6 +10954,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      {
+        url: "https://public-arc-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
+      },
     ],
   },
   5042002: {
@@ -10967,6 +10982,11 @@ export const extraRpcs = {
         url: "wss://arc-testnet-rpc.publicnode.com",
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
+      },
+      {
+        url: "https://public-arc-testnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
