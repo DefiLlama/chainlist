@@ -293,6 +293,8 @@ export const privacyStatement = {
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
   blockvectra:
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+  arfi:
+    "Arfi Technology Private Limited operates the official Arfi Mainnet public RPC (https://rpc.arficoin.com and wss://rpc.arficoin.com/ws). We do not sell personal data or build advertising profiles from RPC traffic. We do not correlate wallet addresses with client IP addresses for marketing, and we do not front-run transactions using RPC metadata. Client IPs and basic request metadata may be processed temporarily for rate limiting, DDoS/abuse prevention, and reliability (including edge/CDN logs). Operational access logs for the public RPC are retained on a short cycle (typically within 7 days) unless needed for security or legal reasons. Signed transactions broadcast through the RPC become public on-chain as part of normal blockchain operation. https://docs.arficoin.com/privacy.html#rpc",
 };
 
 export const extraRpcs = {
@@ -4343,7 +4345,14 @@ export const extraRpcs = {
     possibleRebrand: "It is now a Polkadot chain project renamed: Acuity being built on substrate",
   },
   77: {
-    rpcs: ["https://sokol.poa.network"],
+    rpcs: [
+      {
+        url: "https://rpc.poa.net",
+        tracking: "none",
+        trackingDetails:
+          "POA Network operates https://rpc.poa.net without analytics or IP tracking profiles; standard edge access logs are used solely for DDoS protection.",
+      },
+    ],
   },
   78: {
     rpcs: [
@@ -4405,9 +4414,6 @@ export const extraRpcs = {
       "https://rpc.bitkubchain.io",
       "wss://wss.bitkubchain.io",
     ],
-  },
-  99: {
-    rpcs: ["https://core.poanetwork.dev"],
   },
   101: {
     rpcs: [],
@@ -4627,7 +4633,6 @@ export const extraRpcs = {
           "No IP addresses or user identifiers are stored. Transactions you submit are forwarded to public RPC providers and to the operator's own PulseChain node, which can see them. Rate limited.",
       },
       "https://rpc.gigatheminter.com",
-      "https://rpc-pulsechain.g4mm4.io",
       "https://evex.cloud/pulserpc",
       "wss://evex.cloud/pulsews",
       {
@@ -4955,7 +4960,7 @@ export const extraRpcs = {
       "https://nodes.halo.land",
     ],
   },
-  312: {
+  300: {
     rpcs: [
       {
         url: "https://lb.routeme.sh/rpc/evm/300",
@@ -4977,16 +4982,6 @@ export const extraRpcs = {
         url: "https://zksync-sepolia.api.onfinality.io/public",
         tracking: "limited",
         trackingDetails: privacyStatement.onfinality,
-      },
-      {
-        url: "wss://zksync-sepolia.drpc.org,
-        tracking: "none",
-        trackingDetails: privacyStatement.drpc,
-      },
-      {
-        url: "https://zksync-sepolia.drpc.org",
-        tracking: "none",
-        trackingDetails: privacyStatement.drpc,
       },
     ],
   },
@@ -5360,11 +5355,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       {
-        url: "https://zetachain-athens-evm.blockpi.network/v1/rpc/public",
-        tracking: "limited",
-        trackingDetails: privacyStatement.blockpi,
-      },
-      {
         url: "https://7001.rpc.thirdweb.com",
         tracking: "yes",
         trackingDetails: privacyStatement.thirdweb,
@@ -5392,11 +5382,6 @@ export const extraRpcs = {
         url: "https://lb.routeme.sh/rpc/evm/7000",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
-      },
-      {
-        url: "https://zetachain-evm.blockpi.network/v1/rpc/public",
-        tracking: "limited",
-        trackingDetails: privacyStatement.blockpi,
       },
       {
         url: "https://zetachain-mainnet.g.allthatnode.com/archive/evm",
@@ -7016,7 +7001,6 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
       },
-      "https://rpc-testnet-pulsechain.g4mm4.io",
     ],
   },
   10086: {
@@ -14940,6 +14924,34 @@ export const extraRpcs = {
   },
   52402: {
     rpcs: ["https://rpc1.quinvium.com"],
+  },
+  5452: {
+    rpcs: [
+      {
+        url: "https://rpc.arficoin.com",
+        tracking: "limited",
+        trackingDetails: privacyStatement.arfi,
+      },
+      {
+        url: "wss://rpc.arficoin.com/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.arfi,
+      },
+    ],
+  },
+  312: {
+    rpcs: [
+      {
+        url: "wss://zksync-sepolia.drpc.org",
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
+      },
+      {
+        url: "https://zksync-sepolia.drpc.org",
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
+      },
+    ],
   },
 };
 
