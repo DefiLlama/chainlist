@@ -588,6 +588,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
       },
+      {
+        url: "https://public-ethereum-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
+      },
     ],
   },
   2: {
@@ -1197,6 +1202,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
       },
+      {
+        url: "https://public-bsc-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
+      },
     ],
   },
   97: {
@@ -1266,6 +1276,11 @@ export const extraRpcs = {
         url: "https://bsc-rpc-public.chainpulse.cc/testnet",
         tracking: "limited",
         trackingDetails: privacyStatement.chainpulse,
+      },
+      {
+        url: "https://public-bsc-testnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
@@ -1387,6 +1402,11 @@ export const extraRpcs = {
         url: "https://rpc.driftguard.live/avax",
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://public-avax-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
@@ -1616,6 +1636,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/polygon_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://public-matic-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
@@ -1988,6 +2013,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/arb_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://public-arb-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
@@ -4299,6 +4329,11 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails: privacyStatement.classix,
       },
+      {
+        url: "https://public-etc-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
+      },
     ],
   },
   //Morden testnet deprecated
@@ -4317,6 +4352,11 @@ export const extraRpcs = {
         url: "https://geth-mordor.etc-network.info",
         tracking: "limited",
         trackingDetails: privacyStatement.etcnetworkinfo,
+      },
+      {
+        url: "https://public-etc-mordor.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
@@ -4507,6 +4547,11 @@ export const extraRpcs = {
         url: "https://rpc.swiftnodes.io/rpc/monad",
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
+      },
+      {
+        url: "https://public-monad-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
@@ -5638,6 +5683,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://public-mantle-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
+      },
     ],
   },
   5003: {
@@ -6271,6 +6321,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/base_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://public-base-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
@@ -7674,6 +7729,11 @@ export const extraRpcs = {
         url: "https://rpc.iteradian.com/rpc/public/bittensor-evm",
         tracking: "limited",
         trackingDetails: privacyStatement.iteradian,
+      },
+      {
+        url: "https://public-bittensor-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
@@ -10531,6 +10591,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
       },
+      {
+        url: "https://public-tron-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
+      },
     ],
   },
 
@@ -10889,6 +10954,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      {
+        url: "https://public-arc-mainnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
+      },
     ],
   },
   5042002: {
@@ -10912,6 +10982,11 @@ export const extraRpcs = {
         url: "wss://arc-testnet-rpc.publicnode.com",
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
+      },
+      {
+        url: "https://public-arc-testnet.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
@@ -14670,6 +14745,11 @@ export const extraRpcs = {
         url: "https://lb.routeme.sh/rpc/evm/3448148188",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
+      },
+      {
+        url: "https://public-tron-nile.rpcnode.dev",
+        tracking: "yes",
+        trackingDetails: "https://rpcnode.dev/privacy",
       },
     ],
   },
