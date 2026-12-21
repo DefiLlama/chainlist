@@ -293,6 +293,8 @@ export const privacyStatement = {
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
   blockvectra:
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
+  arfi:
+    "Arfi Technology Private Limited operates the official Arfi Mainnet public RPC (https://rpc.arficoin.com and wss://rpc.arficoin.com/ws). We do not sell personal data or build advertising profiles from RPC traffic. We do not correlate wallet addresses with client IP addresses for marketing, and we do not front-run transactions using RPC metadata. Client IPs and basic request metadata may be processed temporarily for rate limiting, DDoS/abuse prevention, and reliability (including edge/CDN logs). Operational access logs for the public RPC are retained on a short cycle (typically within 7 days) unless needed for security or legal reasons. Signed transactions broadcast through the RPC become public on-chain as part of normal blockchain operation. https://docs.arficoin.com/privacy.html#rpc",
 };
 
 export const extraRpcs = {
@@ -14932,6 +14934,20 @@ export const extraRpcs = {
   },
   52402: {
     rpcs: ["https://rpc1.quinvium.com"],
+  },
+  5452: {
+    rpcs: [
+      {
+        url: "https://rpc.arficoin.com",
+        tracking: "limited",
+        trackingDetails: privacyStatement.arfi,
+      },
+      {
+        url: "wss://rpc.arficoin.com/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.arfi,
+      },
+    ],
   },
 };
 
