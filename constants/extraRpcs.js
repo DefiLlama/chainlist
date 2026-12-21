@@ -14925,6 +14925,15 @@ export const extraRpcs = {
   52402: {
     rpcs: ["https://rpc1.quinvium.com"],
   },
+  888999: {
+    rpcs: [
+      {
+        url: "https://rpc.droox.app",
+        tracking: "none",
+      },
+      {
+        url: "wss://ws.droox.app",
+        tracking: "none",
   5452: {
     rpcs: [
       {
