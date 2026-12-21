@@ -11158,11 +11158,6 @@ export const extraRpcs = {
   },
   2999: {
     rpcs: [
-      {
-        url: "https://lb.routeme.sh/rpc/evm/2999",
-        tracking: "limited",
-        trackingDetails: privacyStatement.routemesh,
-      },
       "https://mainnet.bityuan.com/eth",
       "https://node1.bityuan.com/eth",
       "https://node2.bityuan.com/eth",
