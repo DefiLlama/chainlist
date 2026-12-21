@@ -1,0 +1,23 @@
+export const data = {
+  name: "POA Network",
+  chain: "POA",
+  rpc: ["https://rpc.poa.net"],
+  faucets: ["https://poa.net/explorer/dapps/faucet"],
+  nativeCurrency: {
+    name: "USDC",
+    symbol: "USDC",
+    decimals: 18,
+  },
+  features: [{ name: "EIP155" }, { name: "EIP1559" }],
+  infoURL: "https://poa.net",
+  shortName: "poanet",
+  chainId: 77,
+  networkId: 77,
+  explorers: [
+    {
+      name: "POA Explorer",
+      url: "https://poa.net/explorer",
+      standard: "EIP3091",
+    },
+  ],
+};
