@@ -11,8 +11,8 @@ export const data = {
   features: [{ name: "EIP155" }, { name: "EIP1559" }],
   infoURL: "https://docs.zenith.network/zenith-testnet",
   shortName: "zenith-evm-testnet",
-  chainId: 936485,
-  networkId: 936485,
+  chainId: 936486,
+  networkId: 936486,
   explorers: [
     {
       name: "Zenith EVM Explorer",
