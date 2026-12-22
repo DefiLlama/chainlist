@@ -295,6 +295,8 @@ export const privacyStatement = {
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
   arfi:
     "Arfi Technology Private Limited operates the official Arfi Mainnet public RPC (https://rpc.arficoin.com and wss://rpc.arficoin.com/ws). We do not sell personal data or build advertising profiles from RPC traffic. We do not correlate wallet addresses with client IP addresses for marketing, and we do not front-run transactions using RPC metadata. Client IPs and basic request metadata may be processed temporarily for rate limiting, DDoS/abuse prevention, and reliability (including edge/CDN logs). Operational access logs for the public RPC are retained on a short cycle (typically within 7 days) unless needed for security or legal reasons. Signed transactions broadcast through the RPC become public on-chain as part of normal blockchain operation. https://docs.arficoin.com/privacy.html#rpc",
+  node101:
+    "node101 does not log or store client IP addresses on this public endpoint. Per-IP rate limiting uses keyed hashes of the client IP, not the IP itself, and client IPs are not forwarded to our upstream RPC infrastructure. Traffic passes through Cloudflare. https://node101.io/legal/en/privacy-notice.pdf",
 };
 
 export const extraRpcs = {
@@ -587,6 +589,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/eth_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://rpc.node101.io/ethereum",
+        tracking: "none",
+        trackingDetails: privacyStatement.node101,
       },
     ],
   },
