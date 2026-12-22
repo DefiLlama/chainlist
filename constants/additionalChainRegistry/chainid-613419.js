@@ -1,7 +1,10 @@
 export const data = {
   name: "Galactica Mainnet",
   chain: "GNET",
-  rpc: ["https://galactica-mainnet.g.alchemy.com/public"],
+  rpc: [
+    "https://rpc.galactica.com",
+    "wss://rpc.galactica.com/ws",
+  ],
   nativeCurrency: {
     name: "GNET",
     symbol: "GNET",
