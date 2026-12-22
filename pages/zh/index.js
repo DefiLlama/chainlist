@@ -4,14 +4,13 @@ import { useRouter } from "next/router";
 import Layout from "../../components/Layout";
 import Chain from "../../components/chain";
 import { generateChainData } from "../../utils/fetch";
-import { sharedIdTestnets } from "../../constants/sharedIdTestnets";
 
 export async function getStaticProps() {
   const sortedChains = await generateChainData();
 
   return {
     props: {
-      chains: sortedChains.concat(sharedIdTestnets),
+      chains: sortedChains,
       // messages: (await import(`../../translations/${locale}.json`)).default,
     }
   };
@@ -48,7 +47,7 @@ function Home({ chains }) {
       : sortedChains.filter((chain) => {
           //filter
           return (
-            chain.chain?.toLowerCase().includes(chainToFilter.toLowerCase()) ||
+            chain.chain.toLowerCase().includes(chainToFilter.toLowerCase()) ||
             chain.chainId.toString().toLowerCase().includes(chainToFilter.toLowerCase()) ||
             chain.name.toLowerCase().includes(chainToFilter.toLowerCase()) ||
             (chain.nativeCurrency ? chain.nativeCurrency.symbol : "")

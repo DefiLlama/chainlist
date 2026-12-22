@@ -1,6 +1,5 @@
 import * as React from "react";
 import RPCList from "../RPCList";
-import CopyUrl from "../CopyUrl";
 import { renderProviderText } from "../../utils";
 import { useRouter } from "next/router";
 import Link from "next/link";
@@ -40,31 +39,6 @@ export default function Chain({ chain, autoExpand = false, buttonOnly, lang }) {
 
   if (!chain) {
     return <></>;
-  }
-
-  // Numeric links and wallet actions could select the other network with this ID.
-  if (chain.sharedChainIdWith) {
-    return (
-      <article className="shadow dark:bg-[#0D0D0D] bg-white p-8 rounded-[10px] flex flex-col items-center gap-3 text-center dark:text-[#B3B3B3]">
-        <h2 className="text-xl font-semibold">
-          <a href={chain.infoURL} className="hover:underline">
-            {chain.name}
-          </a>
-        </h2>
-        <p>
-          Chain ID {chain.chainId} (0x{chain.chainId.toString(16)}) · {chain.nativeCurrency.symbol}
-        </p>
-        <p className="text-sm text-amber-800 dark:text-amber-300">
-          {t("shared-chain-id").replace("{network}", chain.sharedChainIdWith)}
-        </p>
-        <div className="flex flex-wrap items-center justify-center text-sm">
-          RPC <CopyUrl url={chain.rpc[0].url} />
-        </div>
-        <a className="text-sm underline" href={chain.explorers[0].url}>
-          {chain.explorers[0].name}
-        </a>
-      </article>
-    );
   }
 
   if (buttonOnly) {

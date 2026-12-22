@@ -4,7 +4,6 @@ import { useRouter } from "next/router";
 import Layout from "../components/Layout";
 import Chain from "../components/chain";
 import { generateChainData } from "../utils/fetch";
-import { sharedIdTestnets } from "../constants/sharedIdTestnets";
 import { useFilteredChains } from '../hooks/useFilteredChains';
 
 export async function getStaticProps() {
@@ -12,7 +11,7 @@ export async function getStaticProps() {
 
   return {
     props: {
-      chains: sortedChains.concat(sharedIdTestnets),
+      chains: sortedChains,
       // messages: (await import(`../translations/${locale}.json`)).default,
     }
   };
