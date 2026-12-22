@@ -1,7 +1,10 @@
 export const data = {
   name: "Galactica Testnet",
   chain: "GNET",
-  rpc: ["https://galactica-cassiopeia.g.alchemy.com/public"],
+  rpc: [
+    "https://rpc.cassiopeia.galactica.com",
+    "wss://rpc.cassiopeia.galactica.com/ws",
+  ],
   faucets: ["https://faucet-cassiopeia.galactica.com"],
   nativeCurrency: {
     name: "Gnet",
@@ -17,7 +20,7 @@ export const data = {
   explorers: [
     {
       name: "Blockscout",
-      url: "https://galactica-cassiopeia.explorer.alchemy.com",
+      url: "https://explorer-cassiopeia.galactica.com",
       icon: "blockscout",
       standard: "EIP3091",
     },
