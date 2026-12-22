@@ -325,6 +325,7 @@ export default {
   "810180": "zklink nova",
   "888888": "vision",
   "900000": "posichain",
+  "1000001": "webchain",
   "1440000": "xrpl evm",
   "2121217": "ggchain",
   "5064014": "ethereal",
