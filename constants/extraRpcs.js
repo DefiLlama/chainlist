@@ -7812,11 +7812,6 @@ export const extraRpcs = {
       },
       "https://rpc.elysiumchain.tech/",
       "https://rpc.elysiumchain.us/",
-      {
-        url: "https://elysium.drpc.org",
-        tracking: "none",
-        trackingDetails: privacyStatement.drpc,
-      },
     ],
   },
   1342: {
@@ -7847,16 +7842,6 @@ export const extraRpcs = {
         url: "https://rpc-elysium-testnet.globalstake.io/",
         tracking: "none",
         trackingDetails: privacyStatement.GlobalStake,
-      },
-      {
-        url: "wss://rpc-robinhood.globalstake.io/ws",
-        tracking: "none",
-        trackingDetails: privacyStatement.GlobalStake,
-      },
-      {
-        url: "https://robinhood.drpc.org",
-        tracking: "none",
-        trackingDetails: privacyStatement.drpc,
       },
     ],
   },
@@ -14794,6 +14779,21 @@ export const extraRpcs = {
         url: "https://robinhood.daybreak-rpc.network",
         tracking: "limited",
         trackingDetails: privacyStatement.daybreak,
+      },
+      {
+        url: "https://robinhood.drpc.org",
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
+      },
+    ],
+  },
+  99901: {
+    rpcs: [
+      "https://rpc.elysium.kinetiq.xyz",
+      {
+        url: "https://elysium.drpc.org",
+        tracking: "none",
+        trackingDetails: privacyStatement.drpc,
       },
     ],
   },
