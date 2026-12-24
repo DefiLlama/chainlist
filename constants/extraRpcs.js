@@ -1,4 +1,6 @@
 export const privacyStatement = {
+  moltnode:
+    "MoltNode has no accounts or API keys and does not store JSON-RPC requests or responses; rate limiting uses IP-keyed counters (IPv4 address or IPv6 /64) held in memory and in Cloudflare's rate-limit counters for seconds to a day, Cloudflare keeps its standard request logs (including IP) for a few days for debugging, upstream providers see MoltNode rather than the user's IP, and no data is sold or shared with advertisers. https://moltnode.ag/privacy",
   xrpc:
     "XRPC.CL operates zero-log public RPC endpoints on sovereign infrastructure in Chile. We do not store IP addresses, request bodies, wallet addresses or transaction metadata. Anonymous rate limiting uses the client IP in memory only for the current window. Metrics are aggregate counters only (network, method, outcome). No KYC required. https://xrpc.cl/tos.html",
   beam:
@@ -587,6 +589,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/eth_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://moltnode.ag/ethereum",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -1197,6 +1204,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
       },
+      {
+        url: "https://moltnode.ag/bnb",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   97: {
@@ -1388,6 +1400,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://moltnode.ag/avalanche",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   250: {
@@ -1456,6 +1473,11 @@ export const extraRpcs = {
         url: "https://rpc.swiftnodes.io/rpc/fantom",
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
+      },
+      {
+        url: "https://moltnode.ag/fantom",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -1616,6 +1638,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/polygon_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://moltnode.ag/polygon",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -1988,6 +2015,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/arb_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://moltnode.ag/arbitrum",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -2381,6 +2413,11 @@ export const extraRpcs = {
         url: "wss://opbnb.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
+      },
+      {
+        url: "https://moltnode.ag/opbnb",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -2805,6 +2842,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://moltnode.ag/optimism",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   11155420: {
@@ -3082,6 +3124,11 @@ export const extraRpcs = {
         url: "wss://gnosis.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
+      },
+      {
+        url: "https://moltnode.ag/gnosis",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -4508,6 +4555,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
       },
+      {
+        url: "https://moltnode.ag/monad",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   163: {
@@ -5054,6 +5106,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://moltnode.ag/zksync",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   196: {
@@ -5094,6 +5151,11 @@ export const extraRpcs = {
         url: "https://xlayer-mainnet.rpc.sentio.xyz",
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
+      },
+      {
+        url: "https://moltnode.ag/xlayer",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -5637,6 +5699,11 @@ export const extraRpcs = {
         url: "https://rpc.driftguard.live/mantle",
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://moltnode.ag/mantle",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -6271,6 +6338,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/base_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://moltnode.ag/base",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -7477,6 +7549,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
       },
+      {
+        url: "https://moltnode.ag/taiko",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   167009: {
@@ -7586,6 +7663,11 @@ export const extraRpcs = {
         url: "https://morph.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
+      },
+      {
+        url: "https://moltnode.ag/morph",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -8244,6 +8326,11 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.sentio,
       },
       "https://rpc.swiftnodes.io/rpc/bob",
+      {
+        url: "https://moltnode.ag/bob",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   42: {
@@ -9224,6 +9311,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
       },
+      {
+        url: "https://moltnode.ag/sei",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   130: {
@@ -9690,6 +9782,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://moltnode.ag/sonic",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   57054: {
@@ -9894,6 +9991,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
       },
+      {
+        url: "https://moltnode.ag/berachain",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   2741: {
@@ -9923,6 +10025,11 @@ export const extraRpcs = {
         url: "https://abstract-mainnet.gateway.tatum.io/",
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
+      },
+      {
+        url: "https://moltnode.ag/abstract",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -10826,6 +10933,11 @@ export const extraRpcs = {
         url: "https://katana.rpc.sentio.xyz",
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
+      },
+      {
+        url: "https://moltnode.ag/katana",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
@@ -11986,7 +12098,12 @@ export const extraRpcs = {
         url: "https://stable.drpc.org",
         tracking: "limited",
         trackingDetails: privacyStatement.drpc,
-      }
+      },
+      {
+        url: "https://moltnode.ag/stable",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   995: {
@@ -12016,6 +12133,11 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.nodeflare,
       },
       "https://rpc.swiftnodes.io/rpc/hyperliquid",
+      {
+        url: "https://moltnode.ag/hyperevm",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   1007: {
@@ -14851,6 +14973,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      {
+        url: "https://moltnode.ag/edge",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
+      },
     ],
   },
   5734951: {
@@ -14936,6 +15063,15 @@ export const extraRpcs = {
         url: "wss://rpc.arficoin.com/ws",
         tracking: "limited",
         trackingDetails: privacyStatement.arfi,
+      },
+    ],
+  },
+  16661: {
+    rpcs: [
+      {
+        url: "https://moltnode.ag/0g",
+        tracking: "limited",
+        trackingDetails: privacyStatement.moltnode,
       },
     ],
   },
