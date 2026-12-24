@@ -1,0 +1,25 @@
+export const data = {
+  "name": "Caelestium",
+  "chain": "CAEL",
+  "network": "mainnet",
+  "rpc": [
+    "https://rpc.caelestium.homes"
+  ],
+  "faucets": [],
+  "nativeCurrency": {
+    "name": "Caelestium",
+    "symbol": "CAEL",
+    "decimals": 18
+  },
+  "infoURL": "https://caelestium.homes",
+  "shortName": "cael",
+  "chainId": 21321,
+  "networkId": 21321,
+  "explorers": [
+    {
+      "name": "Caelestium Explorer",
+      "url": "https://explorer.caelestium.homes",
+      "standard": "none"
+    }
+  ]
+}
