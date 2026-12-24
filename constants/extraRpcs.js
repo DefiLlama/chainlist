@@ -291,6 +291,8 @@ export const privacyStatement = {
     "Iteradian's free public RPC endpoint does not log requests. We do not record request bodies, call parameters, wallet addresses or transaction data, and we never store IP addresses. For per-IP rate limiting we keep a one-way hash of each IP address, keyed with a random secret that changes every day; these hashes expire within 24 hours and cannot be linked back to an address once the day's secret expires. We keep only aggregate counts by method and status. Traffic passes through Cloudflare. No accounts, no cookies, nothing sold or shared. https://iteradian.com/privacy",
   classix:
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
+  chainlove:
+    "For anonymous requests we do not collect any identifying data that lasts longer than 1 minute for the purpose of rate limiting. For registered users we may collect additional data for providing advanced security features.",
   blockvectra:
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
   arfi:
@@ -7043,7 +7045,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
-      "https://api.node.glif.io",
+      {
+        url: "https://filecoin.chain.love",
+        tracking: "none",
+        trackingDetails: privacyStatement.chainlove
+      },        
       "https://node.filutils.com/rpc/v1",
       {
         url: "https://rpc.ankr.com/filecoin",
@@ -7055,7 +7061,6 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.ChainUpCloud,
       },
-      "https://api.chain.love/rpc/v1",
       {
         url: "https://filecoin.drpc.org",
         tracking: "none",
@@ -7086,6 +7091,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.ChainUpCloud,
       },
+      {
+        url: "https://calibration.filecoin.chain.love",
+        tracking: "none",
+        trackingDetails: privacyStatement.chainlove,
+      }
     ],
   },
   13000: {
