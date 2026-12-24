@@ -2888,6 +2888,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/merlin",
     ],
   },
   420: {
@@ -3923,6 +3924,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
+      "https://rpc.swiftnodes.io/rpc/viction",
     ],
   },
   246: {
@@ -4526,6 +4528,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/hashkey",
     ],
   },
   169: {
@@ -5095,6 +5098,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
       },
+      "https://rpc.swiftnodes.io/rpc/xlayer",
     ],
   },
   1287: {
@@ -5196,6 +5200,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/pharos",
     ],
   },
   1856: {
@@ -5294,6 +5299,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/moca",
     ],
   },
   222888: {
@@ -5544,6 +5550,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
       },
+      "https://rpc.swiftnodes.io/rpc/megaeth",
     ],
   },
   2612: {
@@ -7587,6 +7594,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/morph",
     ],
   },
   570: {
@@ -7728,6 +7736,7 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
       },
+      "https://rpc.swiftnodes.io/rpc/flow-evm",
     ],
   },
   1707: {
@@ -8110,6 +8119,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.ankr,
       },
+      "https://rpc.swiftnodes.io/rpc/etherlink",
     ],
   },
   881: {
@@ -8164,6 +8174,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.ankr,
       },
+      "https://rpc.swiftnodes.io/rpc/bitlayer",
     ],
   },
   220312: {
@@ -8286,6 +8297,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
       },
+      "https://rpc.swiftnodes.io/rpc/bsquared",
     ],
   },
   16180: {
@@ -8734,6 +8746,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.sentio,
       },
+      "https://rpc.swiftnodes.io/rpc/cronos-zkevm",
     ],
   },
   20230825: {
@@ -8934,6 +8947,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/metal-l2",
     ],
   },
   80008: {
@@ -9494,6 +9508,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/apechain",
     ],
   },
   33111: {
@@ -9924,6 +9939,7 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
       },
+      "https://rpc.swiftnodes.io/rpc/abstract",
     ],
   },
   20250217: {
@@ -10156,6 +10172,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/lens",
     ],
   },
   37111: {
@@ -10659,6 +10676,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/hemi",
     ],
   },
   743111: {
@@ -10797,6 +10815,7 @@ export const extraRpcs = {
         tracking: "yes",
         trackingDetails: privacyStatement.tatum,
       },
+      "https://rpc.swiftnodes.io/rpc/plume",
     ],
   },
   747474: {
@@ -10855,6 +10874,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/doma",
     ],
   },
   5042: {
@@ -10969,6 +10989,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/xrpl-evm",
     ],
   },
   1449000: {
@@ -11011,6 +11032,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/mezo",
     ],
   },
   54211: {
@@ -11349,6 +11371,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/kite",
     ],
   },
   1229800785: {
@@ -11426,6 +11449,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
+      "https://rpc.swiftnodes.io/rpc/xpla",
     ],
   },
   39: {
@@ -11743,6 +11767,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/orderly",
     ],
   },
   297: {
@@ -11986,7 +12011,8 @@ export const extraRpcs = {
         url: "https://stable.drpc.org",
         tracking: "limited",
         trackingDetails: privacyStatement.drpc,
-      }
+      },
+      "https://rpc.swiftnodes.io/rpc/stable",
     ],
   },
   995: {
@@ -12196,6 +12222,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
+      "https://rpc.swiftnodes.io/rpc/playnance",
     ],
   },
   1875: {
@@ -13564,6 +13591,7 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
       },
+      "https://rpc.swiftnodes.io/rpc/neo-x",
     ],
   },
   49049: {
@@ -14824,6 +14852,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/creditcoin",
     ],
   },
    102031: {
@@ -14842,6 +14871,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/adi",
     ],
   },
   3343: {
@@ -14851,6 +14881,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/edge",
     ],
   },
   5734951: {
@@ -14860,6 +14891,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/jovay",
     ],
   },
   6122: {
@@ -14869,6 +14901,7 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
       },
+      "https://rpc.swiftnodes.io/rpc/tea",
     ],
   },
   2910: {
@@ -14937,6 +14970,46 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.arfi,
       },
+    ],
+  },
+  127001: {
+    rpcs: [
+      "https://rpc.swiftnodes.io/rpc/gravity",
+    ],
+  },
+  99901: {
+    rpcs: [
+      "https://rpc.swiftnodes.io/rpc/elysium",
+    ],
+  },
+  36888: {
+    rpcs: [
+      "https://rpc.swiftnodes.io/rpc/abcore",
+    ],
+  },
+  25363: {
+    rpcs: [
+      "https://rpc.swiftnodes.io/rpc/fluent",
+    ],
+  },
+  16661: {
+    rpcs: [
+      "https://rpc.swiftnodes.io/rpc/0g",
+    ],
+  },
+  4114: {
+    rpcs: [
+      "https://rpc.swiftnodes.io/rpc/citrea",
+    ],
+  },
+  1776: {
+    rpcs: [
+      "https://rpc.swiftnodes.io/rpc/injective",
+    ],
+  },
+  76857769: {
+    rpcs: [
+      "https://rpc.swiftnodes.io/rpc/lumera",
     ],
   },
 };
