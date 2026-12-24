@@ -295,6 +295,8 @@ export const privacyStatement = {
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
   arfi:
     "Arfi Technology Private Limited operates the official Arfi Mainnet public RPC (https://rpc.arficoin.com and wss://rpc.arficoin.com/ws). We do not sell personal data or build advertising profiles from RPC traffic. We do not correlate wallet addresses with client IP addresses for marketing, and we do not front-run transactions using RPC metadata. Client IPs and basic request metadata may be processed temporarily for rate limiting, DDoS/abuse prevention, and reliability (including edge/CDN logs). Operational access logs for the public RPC are retained on a short cycle (typically within 7 days) unless needed for security or legal reasons. Signed transactions broadcast through the RPC become public on-chain as part of normal blockchain operation. https://docs.arficoin.com/privacy.html#rpc",
+  inkexplorer:
+    "Ink Explorer RPC is served by our own Ink nodes and keeps no request logs. Client IP addresses are never stored: rate limiting uses in-memory counters keyed by an HMAC of the address, whose random key exists only in memory and rotates every 24 hours. No cookies, accounts, API keys or analytics, and IP addresses are never linked to wallet addresses. Calls about blocks older than our nodes keep (about the last 10,000) are relayed to dRPC or PublicNode without the client's IP or headers. Traffic passes through Cloudflare for TLS and DDoS protection. https://rpc.inkexplorer.xyz/privacy",
 };
 
 export const extraRpcs = {
@@ -9367,6 +9369,16 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.publicnode,
       },
+      {
+        url: "https://rpc-sepolia.inkexplorer.xyz",
+        tracking: "none",
+        trackingDetails: privacyStatement.inkexplorer,
+      },
+      {
+        url: "wss://rpc-sepolia.inkexplorer.xyz",
+        tracking: "none",
+        trackingDetails: privacyStatement.inkexplorer,
+      },
     ],
   },
   57073: {
@@ -9416,6 +9428,16 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.publicnode,
       },
       "https://rpc.swiftnodes.io/rpc/ink",
+      {
+        url: "https://rpc.inkexplorer.xyz",
+        tracking: "none",
+        trackingDetails: privacyStatement.inkexplorer,
+      },
+      {
+        url: "wss://rpc.inkexplorer.xyz",
+        tracking: "none",
+        trackingDetails: privacyStatement.inkexplorer,
+      },
     ],
   },
   3441006: {
