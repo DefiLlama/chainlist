@@ -14,6 +14,7 @@ export const data = {
   shortName: "ozone",
   chainId: 10121,
   networkId: 10121,
+  chainSlug: "ozone",
   explorers: [
     {
       name: "Ozone Chain Explorer",

@@ -224,6 +224,8 @@ export default {
   "9790": "carbon",
   "10000": "smartbch",
   "10088": "gatelayer",
+  "10120": "ozone",
+  "10121": "ozone",
   "10507": "numbers",
   "11235": "haqq",
   "11820": "artela",
