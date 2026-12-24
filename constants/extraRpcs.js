@@ -291,6 +291,8 @@ export const privacyStatement = {
     "Iteradian's free public RPC endpoint does not log requests. We do not record request bodies, call parameters, wallet addresses or transaction data, and we never store IP addresses. For per-IP rate limiting we keep a one-way hash of each IP address, keyed with a random secret that changes every day; these hashes expire within 24 hours and cannot be linked back to an address once the day's secret expires. We keep only aggregate counts by method and status. Traffic passes through Cloudflare. No accounts, no cookies, nothing sold or shared. https://iteradian.com/privacy",
   classix:
     "Classix records the IP address, the request (method and parameters), the gate region that served it, how long it took and client headers such as user agent and origin. Records are kept indefinitely and may be shared with or sold to third parties, raw or aggregated. https://classix.dev/privacy",
+  nodely:
+    "Nodely runs these public RPCs on its own nodes in Finland and Germany, behind Cloudflare. No account, key, cookies or tracking scripts. Access logs record the client IP, time, JSON-RPC method name, status, size and user agent, never request parameters or response bodies; full IPs are kept up to 100 days for rate limiting, abuse prevention and debugging, then only a /24 (/48) prefix and a salted hash for usage statistics. Requests for data older than our pruned nodes keep are forwarded to dRPC without the client IP or headers. Nothing is sold or shared. https://nodely.io/legal/public-rpc",
   blockvectra:
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
   arfi:
@@ -582,6 +584,16 @@ export const extraRpcs = {
         url: "https://ethras.org/public/ethereum",
         tracking: "limited",
         trackingDetails: privacyStatement.ethras,
+      },
+      {
+        url: "https://eth.nodely.dev",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
+      },
+      {
+        url: "wss://eth.nodely.dev/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
       },
       {
         url: "https://api.blockvectra.com/v1/eth_mainnet/public",
@@ -6268,6 +6280,16 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.driftguard,
       },
       {
+        url: "https://base.nodely.dev",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
+      },
+      {
+        url: "wss://base.nodely.dev/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
+      },
+      {
         url: "https://api.blockvectra.com/v1/base_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
@@ -10888,6 +10910,16 @@ export const extraRpcs = {
         url: "https://arc.drpc.org",
         tracking: "none",
         trackingDetails: privacyStatement.drpc,
+      },
+      {
+        url: "https://arc.nodely.dev",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
+      },
+      {
+        url: "wss://arc.nodely.dev/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.nodely,
       },
     ],
   },
