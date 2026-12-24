@@ -1,4 +1,4 @@
-export const data = {
+{
   "name": "Caelestium",
   "chain": "CAEL",
   "network": "mainnet",
@@ -18,8 +18,7 @@ export const data = {
   "explorers": [
     {
       "name": "Caelestium Explorer",
-      "url": "https://explorer.caelestium.homes",
-      "standard": "none"
+      "url": "https://explorer.caelestium.homes"
     }
   ]
 }
