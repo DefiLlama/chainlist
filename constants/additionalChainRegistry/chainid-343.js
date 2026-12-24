@@ -2,8 +2,7 @@ export const data = {
   "name": "Capital Exchange",
   "chain": "BOURSE",
   "rpc": [
-    "https://rpc.capitalexchange.com",
-    "https://rpc.capitalexchange.digital"
+    "https://rpc.capitalexchange.com"
   ],
   "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],
   "faucets": [],
