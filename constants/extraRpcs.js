@@ -2626,6 +2626,11 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.drpc,
       },
       "https://rpc.swiftnodes.io/rpc/worldchain",
+      {
+        url: "https://api.blockvectra.com/v1/world_mainnet/public",
+        tracking: "limited",
+        trackingDetails: privacyStatement.blockvectra,
+      },
     ],
   },
   4801: {
@@ -5054,6 +5059,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://api.blockvectra.com/v1/zksync_mainnet/public",
+        tracking: "limited",
+        trackingDetails: privacyStatement.blockvectra,
+      },
     ],
   },
   196: {
@@ -7238,6 +7248,11 @@ export const extraRpcs = {
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
       },
+      {
+        url: "https://api.blockvectra.com/v1/linea_mainnet/public",
+        tracking: "limited",
+        trackingDetails: privacyStatement.blockvectra,
+      },
     ],
   },
   2442: {
@@ -9285,6 +9300,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.swiftnodes,
       },
+      {
+        url: "https://api.blockvectra.com/v1/unichain_mainnet/public",
+        tracking: "limited",
+        trackingDetails: privacyStatement.blockvectra,
+      },
     ],
   },
   1301: {
@@ -9416,6 +9436,11 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.publicnode,
       },
       "https://rpc.swiftnodes.io/rpc/ink",
+      {
+        url: "https://api.blockvectra.com/v1/ink_mainnet/public",
+        tracking: "limited",
+        trackingDetails: privacyStatement.blockvectra,
+      },
     ],
   },
   3441006: {
@@ -9893,6 +9918,11 @@ export const extraRpcs = {
         url: "wss://bera.api.pocket.network",
         tracking: "none",
         trackingDetails: privacyStatement.pokt,
+      },
+      {
+        url: "https://api.blockvectra.com/v1/berachain_mainnet/public",
+        tracking: "limited",
+        trackingDetails: privacyStatement.blockvectra,
       },
     ],
   },
