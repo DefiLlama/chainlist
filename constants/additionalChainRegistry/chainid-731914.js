@@ -1,0 +1,22 @@
+export const data = {
+  name: "Aevorix Testnet",
+  chain: "AVRX",
+  rpc: ["https://testnet.aevorix.network/"],
+  faucets: ["https://testnet.aevorix.network/#faucet"],
+  nativeCurrency: {
+    name: "AVRX",
+    symbol: "AVRX",
+    decimals: 18,
+  },
+  infoURL: "https://aevorix.network/rpc",
+  shortName: "avrx-testnet",
+  chainId: 731914,
+  networkId: 731914,
+  explorers: [
+    {
+      name: "AevorixScan",
+      url: "https://explorer.aevorix.network",
+      standard: "none",
+    },
+  ],
+};
