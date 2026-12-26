@@ -295,6 +295,8 @@ export const privacyStatement = {
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
   arfi:
     "Arfi Technology Private Limited operates the official Arfi Mainnet public RPC (https://rpc.arficoin.com and wss://rpc.arficoin.com/ws). We do not sell personal data or build advertising profiles from RPC traffic. We do not correlate wallet addresses with client IP addresses for marketing, and we do not front-run transactions using RPC metadata. Client IPs and basic request metadata may be processed temporarily for rate limiting, DDoS/abuse prevention, and reliability (including edge/CDN logs). Operational access logs for the public RPC are retained on a short cycle (typically within 7 days) unless needed for security or legal reasons. Signed transactions broadcast through the RPC become public on-chain as part of normal blockchain operation. https://docs.arficoin.com/privacy.html#rpc",
+  solidrpc:
+    "SolidRPC records request metadata including timestamp, chain, RPC method, response status, and byte count for service operation and usage analytics, but does not log RPC request bodies or responses. Cloudflare processes IP addresses for DDoS protection and edge rate limiting. https://solidrpc.io/privacy",
 };
 
 export const extraRpcs = {
@@ -587,6 +589,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/eth_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/1",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -1197,6 +1204,11 @@ export const extraRpcs = {
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
       },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/56",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
+      },
     ],
   },
   97: {
@@ -1387,6 +1399,11 @@ export const extraRpcs = {
         url: "https://rpc.driftguard.live/avax",
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/43114",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -1616,6 +1633,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/polygon_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/137",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -1988,6 +2010,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/arb_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/42161",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -2804,6 +2831,11 @@ export const extraRpcs = {
         url: "https://rpc.driftguard.live/op",
         tracking: "none",
         trackingDetails: privacyStatement.driftguard,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/10",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -6271,6 +6303,11 @@ export const extraRpcs = {
         url: "https://api.blockvectra.com/v1/base_mainnet/public",
         tracking: "limited",
         trackingDetails: privacyStatement.blockvectra,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/8453",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
@@ -14794,6 +14831,11 @@ export const extraRpcs = {
         url: "https://robinhood.daybreak-rpc.network",
         tracking: "limited",
         trackingDetails: privacyStatement.daybreak,
+      },
+      {
+        url: "https://rpc.solidrpc.io/public/evm/4663",
+        tracking: "limited",
+        trackingDetails: privacyStatement.solidrpc,
       },
     ],
   },
