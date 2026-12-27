@@ -15066,7 +15066,7 @@ export const extraRpcs = {
   3690369: {
     rpcs: [
       {
-        url: "https://pagachain.com",
+        url: "https://rpc.pagachain.com",
         tracking: "none",
         trackingDetails: privacyStatement.pagachain,
       },
