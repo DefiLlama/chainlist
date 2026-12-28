@@ -1,0 +1,33 @@
+export const data = {
+  "name": "DAC Testnet",
+  "chain": "DAC",
+  "rpc": [
+    "https://rpctest.dachain.tech"
+  ],
+  "faucets": [
+    "https://faucet.dachain.tech"
+  ],
+  "nativeCurrency": {
+    "name": "Testnet DAC Coin",
+    "symbol": "tDACC",
+    "decimals": 18
+  },
+  "features": [
+    { "name": "EIP155" },
+    { "name": "EIP1559" }
+  ],
+  "infoURL": "https://dachain.tech",
+  "shortName": "dactest",
+  "chainId": 21894,
+  "networkId": 21894,
+  "icon": "dac",
+  "chainSlug": "dac",
+  "explorers": [
+    {
+      "name": "DAC Scan Testnet",
+      "url": "https://exptest.dachain.tech",
+      "standard": "EIP3091"
+    }
+  ],
+  "isTestnet": true
+};
