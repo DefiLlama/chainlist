@@ -295,6 +295,8 @@ export const privacyStatement = {
     "BlockVectra's keyless public endpoints are rate-limited by client IP address; request metadata, including client IP addresses, is processed for rate limiting, abuse prevention and service operation. Traffic passes through Cloudflare. https://blockvectra.com/en/privacy/",
   arfi:
     "Arfi Technology Private Limited operates the official Arfi Mainnet public RPC (https://rpc.arficoin.com and wss://rpc.arficoin.com/ws). We do not sell personal data or build advertising profiles from RPC traffic. We do not correlate wallet addresses with client IP addresses for marketing, and we do not front-run transactions using RPC metadata. Client IPs and basic request metadata may be processed temporarily for rate limiting, DDoS/abuse prevention, and reliability (including edge/CDN logs). Operational access logs for the public RPC are retained on a short cycle (typically within 7 days) unless needed for security or legal reasons. Signed transactions broadcast through the RPC become public on-chain as part of normal blockchain operation. https://docs.arficoin.com/privacy.html#rpc",
+  pagachain:
+    "The official Pagachain public RPC does not keep application-level request logs and does not use RPC traffic for advertising or profiling. Client IP addresses are processed by Cloudflare only for standard rate limiting and abuse protection.",
 };
 
 export const extraRpcs = {
@@ -14936,6 +14938,15 @@ export const extraRpcs = {
         url: "wss://rpc.arficoin.com/ws",
         tracking: "limited",
         trackingDetails: privacyStatement.arfi,
+      },
+    ],
+  },
+  3690369: {
+    rpcs: [
+      {
+        url: "https://rpc.pagachain.com",
+        tracking: "none",
+        trackingDetails: privacyStatement.pagachain,
       },
     ],
   },
