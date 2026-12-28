@@ -1,5 +1,5 @@
 export const data = {
-  name: "Zero Private Zone",
+  name: "Zero [Payments Zone]",
   chain: "ZERO",
   rpc: [],
   faucets: [],
@@ -9,7 +9,7 @@ export const data = {
     decimals: 18,
   },
   infoURL: "https://layerzero.network",
-  shortName: "zero-private",
+  shortName: "zero-payments",
   chainId: 33004,
   networkId: 33004,
   explorers: [],

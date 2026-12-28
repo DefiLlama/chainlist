@@ -1,7 +1,7 @@
 export const data = {
-  name: "LayerZero ATLAS",
+  name: "Zero [ATLAS]",
   chain: "ZERO",
-  rpc: [],
+  rpc: ["https://api.atlas.layerzero.network/zone-rpc"],
   faucets: [],
   nativeCurrency: {
     name: "ZRO",
@@ -12,5 +12,11 @@ export const data = {
   shortName: "zero-atlas",
   chainId: 33003,
   networkId: 33003,
-  explorers: [],
+  explorers: [
+    {
+      name: "Zero ATLAS Explorer",
+      url: "https://explorer.atlas.layerzero.network",
+      standard: "EIP3091",
+    },
+  ],
 };

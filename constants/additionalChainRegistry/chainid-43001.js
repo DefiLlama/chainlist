@@ -1,5 +1,5 @@
 export const data = {
-  name: "Zero System Zone Testnet",
+  name: "Zero [System Zone] Testnet",
   chain: "ZERO",
   rpc: [],
   faucets: [],

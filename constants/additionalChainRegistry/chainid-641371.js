@@ -6,7 +6,8 @@ export const data = {
     "https://rpc-testnet.galdrionscan.com"
   ],
   faucets: [
-    "https://galdrionscan.com/faucet"
+    "https://galdrion.com/pioneer/",
+    "https://testnet.galdrionscan.com/#/faucet"
   ],
   nativeCurrency: {
     name: "Testnet Galdrion",
@@ -21,7 +22,7 @@ export const data = {
   explorers: [
     {
       name: "GaldrionScan Testnet",
-      url: "https://galdrionscan.com",
+      url: "https://testnet.galdrionscan.com",
       icon: "https://galdrionscan.com/logo.png",
       standard: "EIP3091"
     }

@@ -1,5 +1,5 @@
 export const data = {
-  name: "Zero Beacon Testnet",
+  name: "Zero [Beacon Chain] Testnet",
   chain: "ZERO",
   rpc: [],
   faucets: [],
