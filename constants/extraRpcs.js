@@ -13017,6 +13017,13 @@ export const extraRpcs = {
       },
     ],
   },
+  89600: {
+    rpcs: [
+      {
+        url: "https://rpc.kron.homes",
+      },
+    ],
+  },
   9007: {
     rpcs: [
       {
