@@ -1,23 +1,26 @@
 export const data = {
-  "name": "Strato",
-  "chain": "Strato",
+  "name": "STRATO",
+  "chain": "STRATO",
+  "icon": "strato",
   "rpc": [
+    "https://app.strato.nexus/rpc",
     "https://noderpc.strato.nexus/rpc",
   ],
   "faucets": [],
   "nativeCurrency": {
-    "name": "Strato USDST",
-    "symbol": "USDST",
+    "name": "STRATO",
+    "symbol": "STRATO",
     "decimals": 18
   },
   "features": [{ "name": "EIP155" }],
-  "infoURL": "https://strato.nexus/",
+  "infoURL": "https://strato.nexus",
   "shortName": "strato",
   "chainId": 123354377739506,
   "networkId": 123354377739506,
   "explorers": [{
-    "name": "Strato Explorer",
-    "url": "https://stratoscan.strato.nexus/",
+    "name": "stratoscan",
+    "url": "https://stratoscan.strato.nexus",
+    "icon": "strato",
     "standard": "EIP3091"
   }]
 }
