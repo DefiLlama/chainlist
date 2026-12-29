@@ -1,12 +1,12 @@
-export const data = {
-  "name": "Liberty Reserve Chain",
+ export const data = {
+  "name": "LRX Chain",
   "chain": "LRX",
   "rpc": [
     "https://rpc.lrxmining.com"
   ],
   "faucets": [],
   "nativeCurrency": {
-    "name": "Liberty Reserve",
+    "name": "LRX",
     "symbol": "LRX",
     "decimals": 18
   },
