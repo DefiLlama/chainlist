@@ -142,6 +142,8 @@ export const privacyStatement = {
     "Information about your computer hardware and software may be automatically collected by Tokenview. This information can include such details as your IP address, browser type, domain names, access times, etc.https://services.tokenview.io/en/protocol",
   thirdweb:
     "Server logs automatically record information and details about your online interactions with us. For example, server logs may record information about your visit to our Site on a particular time and day and collect information such as your device ID and IP address.https://thirdweb.com/privacy",
+  tsx:
+    "The TSX public RPC endpoints keep no request logs: the proxy in front of the nodes writes no access log, and the nodes do not record callers' IP addresses or request contents. There is no per-user rate limiting, no analytics and no third-party service in the path. Transactions sent with eth_sendRawTransaction are broadcast to the network unchanged. https://tsx.network",
   itrocket:
     "We do not track, store or process any personal data. You can check our privacy policy here: https://itrocket.net/privacy-policy/",
   nodeconnect:
@@ -11823,6 +11825,33 @@ export const extraRpcs = {
         url: "https://lb.routeme.sh/rpc/evm/428",
         tracking: "limited",
         trackingDetails: privacyStatement.routemesh,
+      },
+    ],
+  },
+  455: {
+    rpcs: [
+      {
+        url: "https://horizon.tsx.network/rpc",
+        tracking: "none",
+        trackingDetails: privacyStatement.tsx,
+      },
+    ],
+  },
+  454: {
+    rpcs: [
+      {
+        url: "https://bastion.tsx.network/rpc",
+        tracking: "none",
+        trackingDetails: privacyStatement.tsx,
+      },
+    ],
+  },
+  445: {
+    rpcs: [
+      {
+        url: "https://testnet.tsx.network/rpc",
+        tracking: "none",
+        trackingDetails: privacyStatement.tsx,
       },
     ],
   },
