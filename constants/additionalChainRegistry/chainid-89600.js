@@ -9,7 +9,7 @@ export const data = {
     decimals: 18,
   },
   features: [{ name: "EIP155" }, { name: "EIP1559" }],
-  infoURL: "https://www.kron.homes",
+  infoURL: "https://kron-quantum-shield.lovable.app",
   shortName: "kron",
   chainId: 89600,
   networkId: 89600,
