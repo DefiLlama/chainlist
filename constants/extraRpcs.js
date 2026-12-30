@@ -6192,11 +6192,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.zan,
       },
       {
-        url: "https://rpc.numa.network/base",
-        tracking: "yes",
-        trackingDetails: privacyStatement.numa,
-      },
-      {
         url: "https://rpc.owlracle.info/base/70d38ce1826c4a60bb2a8e05a6c8b20f",
         tracking: "limited",
         trackingDetails: privacyStatement.owlracle,
