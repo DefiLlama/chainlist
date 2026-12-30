@@ -3109,7 +3109,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.publicnode,
       },
       {
-        url: " https://endpoints.omniatech.io/v1/gnosis/chiado/public",
+        url: "https://endpoints.omniatech.io/v1/gnosis/chiado/public",
         tracking: "none",
         trackingDetails: privacyStatement.omnia,
       },
@@ -4030,7 +4030,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       {
-        url: " https://rpc.ankr.com/flare",
+        url: "https://rpc.ankr.com/flare",
         tracking: "none",
         trackingDetails: privacyStatement.ankr,
       },
@@ -4363,10 +4363,6 @@ export const extraRpcs = {
       },
       "https://ethnode.primusmoney.com/mainnet",
     ],
-  },
-  80: {
-    rpcs: ["website:https://genechain.io/en/index.html"],
-    rpcWorking: false,
   },
   86: {
     rpcs: [
@@ -5198,10 +5194,6 @@ export const extraRpcs = {
       },
     ],
   },
-  1856: {
-    rpcs: ["rpcWorking:false"],
-    rpcWorking: false,
-  },
   1890: {
     rpcs: [
       {
@@ -5863,9 +5855,6 @@ export const extraRpcs = {
     websiteDead: true,
     rpcWorking: false,
   },
-  9100: {
-    rpcs: ["rpcWorking:false"],
-  },
   10101: {
     rpcs: ["https://eu.mainnet.xixoio.com"],
   },
@@ -5929,9 +5918,6 @@ export const extraRpcs = {
       "https://node.1000x.ch",
     ],
   },
-  31102: {
-    rpcs: ["rpcWorking:false"],
-  },
   32323: {
     rpcs: ["https://mainnet.basedaibridge.com/rpc/"],
   },
@@ -5953,12 +5939,6 @@ export const extraRpcs = {
   },
   39815: {
     rpcs: ["https://mainnet.oho.ai", "https://mainnet-rpc.ohoscan.com", "https://mainnet-rpc2.ohoscan.com"],
-  },
-  42069: {
-    rpcs: ["rpcWorking:false"],
-  },
-  43110: {
-    rpcs: ["rpcWorking:false"],
   },
   45000: {
     rpcs: ["https://rpc.autobahn.network"],
@@ -6389,12 +6369,6 @@ export const extraRpcs = {
   100008: {
     rpcs: ["http://eth-jrpc.mainnet.quarkchain.io:39007"],
   },
-  108801: {
-    rpcs: ["rpcWorking:false"],
-  },
-  110000: {
-    rpcs: ["rpcWorking:false"],
-  },
   110001: {
     rpcs: ["http://eth-jrpc.devnet.quarkchain.io:39900"],
   },
@@ -6439,9 +6413,6 @@ export const extraRpcs = {
     rpcs: [],
     websiteDead: true,
     rpcWorking: false,
-  },
-  281121: {
-    rpcs: ["rpcWorking:false"],
   },
   534352: {
     rpcs: [
@@ -10517,7 +10488,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.pokt,
       },
       {
-        url: "public-trx-mainnet.fastnode.io",
+        url: "https://public-trx-mainnet.fastnode.io",
         tracking: "none",
         trackingDetails: privacyStatement.fastnode,
       },
