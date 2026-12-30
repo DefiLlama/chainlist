@@ -3,7 +3,7 @@ export const data = {
   "chain": "BDAG",
   "icon": "BDAG",
   "rpc": [
-    "​https://rpc.awakening.bdagscan.com",
+    "https://rpc.awakening.bdagscan.com",
     "https://relay.awakening.bdagscan.com",
   ],
   "features": [{ "name": "EIP155" }, { "name": "EIP1559" }],

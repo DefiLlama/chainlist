@@ -17,7 +17,7 @@ export const data = {
   "explorers": [
     {
       "name": "Midl Mainnet Explorer",
-      "url": "blockscout.midl.xyz",
+      "url": "https://blockscout.midl.xyz",
       "icon": "midl",
       "standard": "EIP3091"
     }
