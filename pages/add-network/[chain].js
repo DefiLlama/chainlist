@@ -4,6 +4,7 @@ import Link from "next/link";
 // import { useTranslations } from "next-intl";
 import { notTranslation as useTranslations } from "../../utils";
 import { populateChain, fetchWithCache } from "../../utils/fetch";
+import { getChainPaths } from "../../utils/paths";
 import AddNetwork from "../../components/chain";
 import Layout from "../../components/Layout";
 import RPCList from "../../components/RPCList";
@@ -49,22 +50,7 @@ export async function getStaticProps({ params }) {
 export async function getStaticPaths() {
   const chains = await fetchWithCache("https://chainid.network/chains.json");
 
-  const paths = chains
-    .map((chain) => [
-      {
-        params: {
-          chain: chain.chainId.toString(),
-        },
-      },
-      {
-        params: {
-          chain: chain.name.toLowerCase(),
-        },
-      },
-    ])
-    .flat();
-
-  return { paths, fallback: false };
+  return { paths: getChainPaths(chains), fallback: false };
 }
 
 function Chain({ chain }) {
