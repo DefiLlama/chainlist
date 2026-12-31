@@ -14,7 +14,7 @@ export const data = {
       "symbol": "ETH",
       "decimals": 18
     },
-    "infoURL": "https://docs.base.org/base-chain/quickstart/connecting-to-base",
+    "infoURL": "https://www.base.org/chain",
     "shortName": "base-vibenet",
     "chainId": 84538453,
     "networkId": 84538453,
