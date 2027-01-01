@@ -1,6 +1,6 @@
 export const privacyStatement = {
   xrpc:
-    "XRPC.CL operates zero-log public RPC endpoints on sovereign infrastructure in Chile. We do not store IP addresses, request bodies, wallet addresses or transaction metadata. Anonymous rate limiting uses the client IP in memory only for the current window. Metrics are aggregate counters only (network, method, outcome). No KYC required. https://xrpc.cl/tos.html",
+    "XRPC (xrpc.sh / xrpc.cl) operates zero-log public RPC endpoints on sovereign infrastructure. We do not store IP addresses, request bodies, wallet addresses or transaction metadata. Anonymous rate limiting uses the client IP in memory only for the current window. Metrics are aggregate counters only (network, method, outcome). No KYC required. https://xrpc.sh/privacy.html",
   beam:
     "Beam does not log or store IP addresses, user agents or request bodies. Rate limiting uses the client IP in memory only for the current one-second window. Only aggregate counts (per method, per hour, per referring dApp origin) and a daily-salted, non-reversible unique-client estimate are kept. Signed transactions submitted via eth_sendRawTransaction are forwarded unchanged and retained for operational records (they are public once mined). https://beamrpc.com/privacy/",
   degenprotocol:
@@ -304,6 +304,16 @@ export const extraRpcs = {
         url: "https://eth.backrun.io",
         tracking: "limited",
         trackingDetails: privacyStatement.backrun,
+      },
+      {
+        url: "https://xrpc.sh/eth",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
+        url: "wss://xrpc.sh/eth/ws",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
       },
       {
         url: "https://xrpc.cl/eth",
@@ -984,6 +994,11 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.backrun,
       },
       {
+        url: "https://xrpc.sh/bsc",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
         url: "https://xrpc.cl/bsc",
         tracking: "none",
         trackingDetails: privacyStatement.xrpc,
@@ -1275,6 +1290,11 @@ export const extraRpcs = {
   43114: {
     rpcs: [
       {
+        url: "https://xrpc.sh/avalanche",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
         url: "https://xrpc.cl/avalanche",
         tracking: "none",
         trackingDetails: privacyStatement.xrpc,
@@ -1461,6 +1481,11 @@ export const extraRpcs = {
   },
   137: {
     rpcs: [
+      {
+        url: "https://xrpc.sh/polygon",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
       {
         url: "https://xrpc.cl/polygon",
         tracking: "none",
@@ -1837,6 +1862,11 @@ export const extraRpcs = {
   },
   42161: {
     rpcs: [
+      {
+        url: "https://xrpc.sh/arbitrum",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
       {
         url: "https://xrpc.cl/arbitrum",
         tracking: "none",
@@ -2653,6 +2683,11 @@ export const extraRpcs = {
   },
   10: {
     rpcs: [
+      {
+        url: "https://xrpc.sh/optimism",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
       {
         url: "https://xrpc.cl/optimism",
         tracking: "none",
@@ -6110,6 +6145,11 @@ export const extraRpcs = {
   8453: {
     rpcs: [
       {
+        url: "https://xrpc.sh/base",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
+      {
         url: "https://xrpc.cl/base",
         tracking: "none",
         trackingDetails: privacyStatement.xrpc,
@@ -6589,6 +6629,11 @@ export const extraRpcs = {
   },
   11155111: {
     rpcs: [
+      {
+        url: "https://xrpc.sh/sepolia",
+        tracking: "none",
+        trackingDetails: privacyStatement.xrpc,
+      },
       {
         url: "https://xrpc.cl/sepolia",
         tracking: "none",
