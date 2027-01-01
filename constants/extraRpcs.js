@@ -591,7 +591,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.blockvectra,
       },
       {
-        url: "https://rpc.solidrpc.io/public/evm/1",
+        url: "https://public.solidrpc.io/evm/1",
         tracking: "limited",
         trackingDetails: privacyStatement.solidrpc,
       },
@@ -1205,7 +1205,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.blockvectra,
       },
       {
-        url: "https://rpc.solidrpc.io/public/evm/56",
+        url: "https://public.solidrpc.io/evm/56",
         tracking: "limited",
         trackingDetails: privacyStatement.solidrpc,
       },
@@ -1401,7 +1401,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.driftguard,
       },
       {
-        url: "https://rpc.solidrpc.io/public/evm/43114",
+        url: "https://public.solidrpc.io/evm/43114",
         tracking: "limited",
         trackingDetails: privacyStatement.solidrpc,
       },
@@ -1635,7 +1635,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.blockvectra,
       },
       {
-        url: "https://rpc.solidrpc.io/public/evm/137",
+        url: "https://public.solidrpc.io/evm/137",
         tracking: "limited",
         trackingDetails: privacyStatement.solidrpc,
       },
@@ -2012,7 +2012,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.blockvectra,
       },
       {
-        url: "https://rpc.solidrpc.io/public/evm/42161",
+        url: "https://public.solidrpc.io/evm/42161",
         tracking: "limited",
         trackingDetails: privacyStatement.solidrpc,
       },
@@ -2833,7 +2833,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.driftguard,
       },
       {
-        url: "https://rpc.solidrpc.io/public/evm/10",
+        url: "https://public.solidrpc.io/evm/10",
         tracking: "limited",
         trackingDetails: privacyStatement.solidrpc,
       },
@@ -6305,7 +6305,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.blockvectra,
       },
       {
-        url: "https://rpc.solidrpc.io/public/evm/8453",
+        url: "https://public.solidrpc.io/evm/8453",
         tracking: "limited",
         trackingDetails: privacyStatement.solidrpc,
       },
@@ -14833,7 +14833,7 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.daybreak,
       },
       {
-        url: "https://rpc.solidrpc.io/public/evm/4663",
+        url: "https://public.solidrpc.io/evm/4663",
         tracking: "limited",
         trackingDetails: privacyStatement.solidrpc,
       },
