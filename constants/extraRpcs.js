@@ -11,6 +11,8 @@ export const privacyStatement = {
     "Blockswap RPC does not track any kind of user information at the builder RPC level (i.e. IP, location, etc.) nor is any information logged. All blocks are encrypted when passed between proposers, builders, relayers, and Ethereum. It does not transmit any transactions to the relayer. We use analytical cookies to see which content on the Site is highly frequented and also to analyze if content should be updated or improved. These cookies process and save data like your browser type, referrer URLs, operating system, date/time stamp, views and clicks on the Site, and your (truncated) IP address. For more information please visit: https://docs.pon.network/pon/privacy",
   "48Club":
     "IP addresses will be read for rate-limit purpose without being actively stored at application layer. Also notice that we don't actively purge user footprint in lower-level protocol.",
+  aere:
+    "rpc2.aere.network and testnet-rpc.aere.network record the time, the result, the size and the duration of a request, not the address it came from; their records of errors and refused requests carry the IP address and are deleted after 14 days. rpc.aere.network and wss.aere.network are processed like our website: the IP address and the browser identification are used to deliver the answer and to protect against abuse, not for profiles or marketing, and are not sold. https://aere.network/privacy-policy.html",
   unitedbloc:
     "UnitedBloc does not collect or store any PII information. UnitedBloc does use IP addresses and transaction requests solely for service management purposes. Performance measurements such as rate limiting and routing rules require the analysis of IP addresses and response time measurements require the analysis of transaction requests. UnitedBloc does not and will never use RPC requests to front run transactions.",
   glc: "The types of Personal Data that we collect directly from you or from third parties depend on the circumstances of collection and on the nature of the service requested or transaction undertaken. It may include (but is not limited to Personal information that links back to an individual, e.g. name, gender, date of birth, and other personal identification numbers Contact information, e.g. address phone number and email address Technical information e.g IP address for API services and login Statistical data such as website visits, for example hits to the GLCscan websie. (check out our privacy statement here: https://glscan.io/Policy)",
@@ -7577,6 +7579,25 @@ export const extraRpcs = {
       },
     ],
   },
+  2800: {
+    rpcs: [
+      {
+        url: "https://rpc.aere.network",
+        tracking: "limited",
+        trackingDetails: privacyStatement.aere,
+      },
+      {
+        url: "https://rpc2.aere.network",
+        tracking: "limited",
+        trackingDetails: privacyStatement.aere,
+      },
+      {
+        url: "wss://wss.aere.network",
+        tracking: "limited",
+        trackingDetails: privacyStatement.aere,
+      },
+    ],
+  },
   2818: {
     rpcs: [
       {
@@ -8136,6 +8157,20 @@ export const extraRpcs = {
   },
   7171: {
     rpcs: ["https://connect.bit-rock.io", "https://brockrpc.io"],
+  },
+  28001: {
+    rpcs: [
+      {
+        url: "https://testnet-rpc.aere.network",
+        tracking: "limited",
+        trackingDetails: privacyStatement.aere,
+      },
+      {
+        url: "wss://testnet-rpc.aere.network/ws",
+        tracking: "limited",
+        trackingDetails: privacyStatement.aere,
+      },
+    ],
   },
   28882: {
     rpcs: [

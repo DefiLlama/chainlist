@@ -12,4 +12,11 @@ export const data = {
   shortName: "aere-testnet",
   chainId: 28001,
   networkId: 28001,
+  explorers: [
+    {
+      name: "Aere Testnet Explorer",
+      url: "https://aere.network/testnet-explorer",
+      standard: "EIP3091",
+    },
+  ],
 };
