@@ -1477,10 +1477,6 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.routemesh,
       },
       {
-      url: "https://public.blazingnode.com",
-      tracking: "none",
-      },
-      {
         url: "https://rpc.nodeflare.app/polygon/public",
         tracking: "none",
         trackingDetails: privacyStatement.nodeflare,
@@ -1601,11 +1597,6 @@ export const extraRpcs = {
         url: "https://rpc-polygon.blockmachine.io/",
         tracking: "none",
         trackingDetails: privacyStatement.blockmachine,
-      },
-      {
-        url: "https://polygon-mainnet.rpc.thyme.sh/public",
-        tracking: "none",
-        trackingDetails: privacyStatement.thyme,
       },
       {
         url: "https://rpc.driftguard.live/pol",
