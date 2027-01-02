@@ -20,7 +20,7 @@ export const data = {
   explorers: [
     {
       name: "Nowa Mainnet Alpha Explorer",
-      url: "https://mainnetalpha.nowa.finance",
+      url: "https://nowascan.com",
       standard: "EIP3091",
       icon: "https://nowa.finance/favicon.svg",
     }
