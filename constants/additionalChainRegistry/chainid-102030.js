@@ -1,5 +1,5 @@
 export const data = {
-  name: "Creditcoin",
+  name: "CTC Chain",
   chain: "CTC",
   rpc: ["https://mainnet3.creditcoin.network"],
   faucets: [],
@@ -9,7 +9,7 @@ export const data = {
     decimals: 18
   },
   features: [{ name: "EIP155" }, { name: "EIP1559" }],
-  infoURL: "https://creditcoin.org",
+  infoURL: "https://ctcchain.org",
   shortName: "ctc",
   chainId: 102030,
   networkId: 102030,
