@@ -47,7 +47,12 @@ export default function RPCList({ chain, lang }) {
         })
       : chains;
 
-    const topRpc = sortedData[0]?.data ?? {};
+    // score against the best endpoint, not the first row: with sorting paused that row can be dead or stale
+    const topRpc =
+      chains
+        .map((c) => c.data)
+        .filter((d) => d?.height && d.latency)
+        .sort((a, b) => b.height - a.height || a.latency - b.latency)[0] ?? {};
 
     return sortedData.map(({ data, ...rest }) => {
       const { height = null, latency = null, url = "" } = data || {};
